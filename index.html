@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Street Votes — Centre for British Progress</title>
+<meta name="description" content="Street votes are a community-led planning tool that let neighbours vote to allow gentle density on their own street. A Centre for British Progress microsite." />
+<meta property="og:title" content="Street Votes — Centre for British Progress" />
+<meta property="og:description" content="Empowering local communities for more and better homes, street by street." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#FFFBEA" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=Inter+Tight:wght@550&family=Merriweather:wght@300&family=Roboto+Mono:wght@400&display=swap" />
+
+<script type="module" src="/src/main.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="/" aria-label="Centre for British Progress home">
+    <span class="logo-svg" aria-hidden="true">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 178.639L86.3961 120.713ZM183.277 23.7559L130.672 76.4024L122.954 69.4697L171.414 20.9881L183.277 23.7559Z"
+          fill="#283131"/>
+      </svg>
+    </span>
+    <span class="logo-text">Centre for British Progress</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul id="primary-nav">
+      <li><a href="#what">What</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#voices">Endorsements</a></li>
+      <li><a href="#supporters">Supporters</a></li>
+      <li><a href="#international">International</a></li>
+      <li><a href="#contact" class="nav-cta">Get involved</a></li>
+    </ul>
+  </nav>
+  <button class="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-nav"><div></div><div></div><div></div></button>
+</header>
+
+<!-- ---------------- HERO ---------------- -->
+<section class="hero hero--with-quotes" id="top">
+  <div class="hero-rules" aria-hidden="true"></div>
+  <div class="hero-grid-layer">
+
+    <!-- Blueprint terraced street -->
+    <div class="main-background-image" aria-hidden="true">
+      <svg viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#fff" stroke-width="1.2">
+        <line x1="20" y1="340" x2="580" y2="340"/>
+        <line x1="20" y1="346" x2="580" y2="346" opacity=".5"/>
+
+        <line x1="50" y1="340" x2="50" y2="180"/>
+        <path d="M50 180 L70 180 M70 180 L70 190 L66 194 L54 194 L50 190 Z"/>
+
+        <path d="M90 340 L90 220 L150 220 L150 340 Z"/>
+        <path d="M90 220 L120 190 L150 220"/>
+        <rect x="100" y="240" width="16" height="22"/>
+        <rect x="124" y="240" width="16" height="22"/>
+        <rect x="100" y="275" width="16" height="22"/>
+        <rect x="124" y="275" width="16" height="22"/>
+        <rect x="112" y="310" width="16" height="30"/>
+        <line x1="90" y1="340" x2="90" y2="380" stroke-dasharray="3 3" opacity=".6"/>
+
+        <path d="M150 340 L150 220 L210 220 L210 340 Z"/>
+        <path d="M150 220 L180 190 L210 220"/>
+        <rect x="160" y="240" width="16" height="22"/>
+        <rect x="184" y="240" width="16" height="22"/>
+        <rect x="160" y="275" width="16" height="22"/>
+        <rect x="184" y="275" width="16" height="22"/>
+        <rect x="172" y="310" width="16" height="30"/>
+
+        <path d="M210 340 L210 170 L270 170 L270 340 Z"/>
+        <path d="M210 170 L240 140 L270 170"/>
+        <rect x="220" y="190" width="16" height="22"/>
+        <rect x="244" y="190" width="16" height="22"/>
+        <rect x="220" y="225" width="16" height="22"/>
+        <rect x="244" y="225" width="16" height="22"/>
+        <rect x="220" y="260" width="16" height="22"/>
+        <rect x="244" y="260" width="16" height="22"/>
+        <rect x="220" y="295" width="16" height="22"/>
+        <rect x="244" y="295" width="16" height="22"/>
+        <rect x="232" y="325" width="16" height="15"/>
+        <line x1="290" y1="170" x2="290" y2="225" stroke-dasharray="3 3" opacity=".7"/>
+        <path d="M286 176 L290 170 L294 176" opacity=".8"/>
+        <path d="M286 219 L290 225 L294 219" opacity=".8"/>
+        <text x="298" y="202" fill="#fff" stroke="none" font-family="Roboto Mono, monospace" font-size="11" opacity=".85">+1</text>
+
+        <path d="M270 340 L270 220 L330 220 L330 340 Z"/>
+        <path d="M270 220 L300 190 L330 220"/>
+        <rect x="280" y="240" width="16" height="22"/>
+        <rect x="304" y="240" width="16" height="22"/>
+        <rect x="280" y="275" width="16" height="22"/>
+        <rect x="304" y="275" width="16" height="22"/>
+        <rect x="292" y="310" width="16" height="30"/>
+
+        <path d="M330 340 L330 170 L390 170 L390 340 Z"/>
+        <path d="M330 170 L360 140 L390 170"/>
+        <rect x="340" y="190" width="16" height="22"/>
+        <rect x="364" y="190" width="16" height="22"/>
+        <rect x="340" y="225" width="16" height="22"/>
+        <rect x="364" y="225" width="16" height="22"/>
+        <rect x="340" y="260" width="16" height="22"/>
+        <rect x="364" y="260" width="16" height="22"/>
+        <rect x="340" y="295" width="16" height="22"/>
+        <rect x="364" y="295" width="16" height="22"/>
+        <rect x="352" y="325" width="16" height="15"/>
+
+        <path d="M390 340 L390 220 L450 220 L450 340 Z"/>
+        <path d="M390 220 L420 190 L450 220"/>
+        <rect x="400" y="240" width="16" height="22"/>
+        <rect x="424" y="240" width="16" height="22"/>
+        <rect x="400" y="275" width="16" height="22"/>
+        <rect x="424" y="275" width="16" height="22"/>
+        <rect x="412" y="310" width="16" height="30"/>
+
+        <path d="M450 340 L450 220 L510 220 L510 340 Z"/>
+        <path d="M450 220 L480 190 L510 220"/>
+        <rect x="460" y="240" width="16" height="22"/>
+        <rect x="484" y="240" width="16" height="22"/>
+        <rect x="460" y="275" width="16" height="22"/>
+        <rect x="484" y="275" width="16" height="22"/>
+        <rect x="472" y="310" width="16" height="30"/>
+
+        <line x1="548" y1="340" x2="548" y2="260"/>
+        <circle cx="548" cy="240" r="28"/>
+        <circle cx="540" cy="232" r="10" opacity=".5"/>
+        <circle cx="560" cy="248" r="8" opacity=".5"/>
+      </svg>
+    </div>
+
+    <div class="image-card" aria-hidden="true">
+      <svg viewBox="0 0 220 170" fill="none" stroke="#3a8d5d" stroke-width="1.2" xmlns="http://www.w3.org/2000/svg">
+        <rect x="40" y="60" width="60" height="90"/>
+        <path d="M40 60 L70 35 L100 60"/>
+        <rect x="50" y="78" width="14" height="18"/>
+        <rect x="76" y="78" width="14" height="18"/>
+        <rect x="50" y="108" width="14" height="18"/>
+        <rect x="76" y="108" width="14" height="18"/>
+
+        <rect x="120" y="30" width="60" height="120" stroke-dasharray="4 3"/>
+        <path d="M120 30 L150 5 L180 30" stroke-dasharray="4 3"/>
+        <rect x="130" y="48" width="14" height="18" stroke-dasharray="3 3"/>
+        <rect x="156" y="48" width="14" height="18" stroke-dasharray="3 3"/>
+        <rect x="130" y="78" width="14" height="18" stroke-dasharray="3 3"/>
+        <rect x="156" y="78" width="14" height="18" stroke-dasharray="3 3"/>
+        <rect x="130" y="108" width="14" height="18" stroke-dasharray="3 3"/>
+        <rect x="156" y="108" width="14" height="18" stroke-dasharray="3 3"/>
+
+        <line x1="108" y1="75" x2="115" y2="75" opacity=".7"/>
+        <line x1="108" y1="45" x2="115" y2="45" opacity=".7"/>
+        <path d="M112 70 L112 50" opacity=".7"/>
+        <path d="M108 54 L112 50 L116 54" opacity=".7"/>
+
+        <line x1="20" y1="150" x2="200" y2="150"/>
+      </svg>
+    </div>
+
+    <div class="cross-hero-image"></div>
+
+    <div class="text-card">
+      <h1 class="main-title">More homes,<br/>street by street.</h1>
+      <p class="hero-lede">Street votes let neighbours choose to allow gentle density on their own road — and share the value it unlocks.</p>
+      <div class="hero-ctas">
+        <a class="main-button outline" href="#how">How it works</a>
+        <a class="hero-jump" href="#voices">Read the endorsements →</a>
+      </div>
+    </div>
+
+    <div class="cross-hero-text"></div>
+  </div>
+</section>
+
+<!-- ---------------- FEATURED QUOTES (above the fold) ---------------- -->
+<section class="voices-featured-band" aria-label="Featured endorsements">
+  <span class="basic-cross green tl"></span>
+  <span class="basic-cross green tr"></span>
+  <span class="basic-cross green bl"></span>
+  <span class="basic-cross green br"></span>
+  <div class="voices-featured">
+    <!--QUOTES_FEATURED-->
+  </div>
+</section>
+
+<!-- ---------------- WHAT ARE STREET VOTES ---------------- -->
+<section class="overview-section" id="what">
+  <div class="overview-grid">
+    <span class="basic-cross tl"></span>
+    <span class="basic-cross tr"></span>
+    <span class="basic-cross bl"></span>
+    <span class="basic-cross br"></span>
+
+    <div class="overview-card">
+      <div class="overview-card-header">
+        <span class="section-micro">+ What it is</span>
+        <span class="section-eyebrow">A planning tool, in the hands of a street.</span>
+        <h2>Britain doesn’t have enough homes. Street votes let a street decide, together, that theirs can have more.</h2>
+      </div>
+      <div class="overview-card-content">
+        <div>
+          <p>Street votes are a new planning mechanism that sits alongside the existing system. On a single street, residents work together — with an architect or builder — to propose a design code that permits certain extensions, loft conversions or additional dwellings.</p>
+          <p>If a supermajority of the people who actually live on the street votes in favour, the plan becomes planning permission. Everyone on the street can build within the rules the street itself set.</p>
+        </div>
+        <div>
+          <p>It is aimed at the places we already urbanise — terraces, semis, low-rise suburbs close to stations — where there is both infrastructure and room to add a storey or a side return without anyone losing amenity.</p>
+          <p>The policy does two unusual things at once: give neighbours more real control over what happens on their street, and unlock tens of thousands of additional homes a year on land that is already built on.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ---------------- HOW IT WORKS ---------------- -->
+<section class="how" id="how">
+  <div class="section-head">
+    <span class="section-micro">+ Process</span>
+    <span class="section-eyebrow">Four steps from neighbour to permission.</span>
+    <h2>How a street vote works.</h2>
+  </div>
+  <div class="how-grid">
+    <span class="basic-cross tl"></span>
+    <span class="basic-cross tr"></span>
+    <span class="basic-cross bl"></span>
+    <span class="basic-cross br"></span>
+
+    <div class="how-card">
+      <span class="how-step">01</span>
+      <span class="research-content-type"><span>Propose</span></span>
+      <div class="how-illus">
+        <svg viewBox="0 0 160 120" fill="none" stroke="#293131" stroke-width="1" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="20" width="80" height="90"/>
+          <line x1="30" y1="40" x2="90" y2="40"/>
+          <line x1="30" y1="52" x2="90" y2="52"/>
+          <line x1="30" y1="64" x2="72" y2="64"/>
+          <line x1="30" y1="82" x2="70" y2="82"/>
+          <line x1="30" y1="92" x2="82" y2="92"/>
+          <path d="M105 44 L140 44 M140 44 L135 38 M140 44 L135 50" opacity=".7"/>
+          <rect x="112" y="58" width="34" height="44"/>
+          <path d="M112 58 L129 46 L146 58"/>
+          <rect x="118" y="68" width="8" height="10"/>
+          <rect x="132" y="68" width="8" height="10"/>
+          <rect x="125" y="88" width="8" height="14"/>
+        </svg>
+      </div>
+      <h3>A resident group drafts a design code.</h3>
+      <p>Neighbours work with an architect to set the rules — what kind of extensions or new homes are allowed, at what height, with what materials.</p>
+    </div>
+
+    <div class="how-card">
+      <span class="how-step">02</span>
+      <span class="research-content-type"><span>Check</span></span>
+      <div class="how-illus">
+        <svg viewBox="0 0 160 120" fill="none" stroke="#293131" stroke-width="1" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="22" width="70" height="86"/>
+          <path d="M40 42 L58 60 L92 30" stroke-width="1.3"/>
+          <line x1="40" y1="76" x2="90" y2="76"/>
+          <line x1="40" y1="88" x2="82" y2="88"/>
+          <line x1="40" y1="96" x2="72" y2="96"/>
+          <circle cx="125" cy="56" r="18"/>
+          <line x1="138" y1="68" x2="150" y2="80"/>
+          <line x1="118" y1="56" x2="132" y2="56"/>
+          <line x1="125" y1="49" x2="125" y2="63"/>
+        </svg>
+      </div>
+      <h3>Proposals are checked against national standards.</h3>
+      <p>Every plan has to meet rigorous rules on climate, biodiversity, drainage and design before it ever reaches the ballot.</p>
+    </div>
+
+    <div class="how-card">
+      <span class="how-step">03</span>
+      <span class="research-content-type"><span>Vote</span></span>
+      <div class="how-illus">
+        <svg viewBox="0 0 160 120" fill="none" stroke="#293131" stroke-width="1" xmlns="http://www.w3.org/2000/svg">
+          <rect x="30" y="30" width="100" height="60"/>
+          <path d="M30 50 L130 50"/>
+          <rect x="40" y="58" width="80" height="18"/>
+          <line x1="50" y1="66" x2="70" y2="66"/>
+          <path d="M75 66 L82 72 L95 56" stroke-width="1.3"/>
+          <line x1="60" y1="96" x2="100" y2="96"/>
+          <path d="M74 96 L74 108 M86 96 L86 108"/>
+        </svg>
+      </div>
+      <h3>Residents vote — supermajority required.</h3>
+      <p>Only people who actually live on the street get a vote. Tenants vote, not landlords. The bar is deliberately high.</p>
+    </div>
+
+    <div class="how-card">
+      <span class="how-step">04</span>
+      <span class="research-content-type"><span>Build</span></span>
+      <div class="how-illus">
+        <svg viewBox="0 0 160 120" fill="none" stroke="#293131" stroke-width="1" xmlns="http://www.w3.org/2000/svg">
+          <line x1="20" y1="104" x2="148" y2="104"/>
+          <path d="M40 104 L40 70 L60 70 L60 104"/>
+          <path d="M40 70 L50 60 L60 70"/>
+          <rect x="45" y="78" width="10" height="12"/>
+          <path d="M70 104 L70 50 L95 50 L95 104"/>
+          <path d="M70 50 L82 38 L95 50"/>
+          <rect x="76" y="58" width="8" height="10"/>
+          <rect x="84" y="58" width="8" height="10"/>
+          <rect x="76" y="74" width="8" height="10"/>
+          <rect x="84" y="74" width="8" height="10"/>
+          <rect x="80" y="92" width="8" height="12"/>
+          <path d="M105 104 L105 75 L125 75 L125 104"/>
+          <path d="M105 75 L115 65 L125 75"/>
+          <rect x="110" y="82" width="10" height="12"/>
+          <line x1="130" y1="50" x2="130" y2="60" stroke-dasharray="2 3"/>
+          <line x1="126" y1="56" x2="134" y2="56"/>
+        </svg>
+      </div>
+      <h3>Permission is granted — and value is shared.</h3>
+      <p>Every homeowner on the street gains planning permission to build within the rules. Part of the uplift funds new council homes locally.</p>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider">
+  <span class="basic-cross tl"></span>
+  <span class="basic-cross tr"></span>
+  <span class="basic-cross bl"></span>
+  <span class="basic-cross br"></span>
+</div>
+
+<!-- ---------------- VOICES ---------------- -->
+<section class="voices" id="voices">
+  <div class="section-head section-head--invert">
+    <span class="section-micro">+ All endorsements</span>
+    <span class="section-eyebrow">All endorsements</span>
+    <h2>Across the aisle, <!--QUOTES_TOTAL--> public endorsements for street votes.</h2>
+  </div>
+
+  <div class="voices-wall">
+    <span class="basic-cross green tl"></span>
+    <span class="basic-cross green tr"></span>
+    <span class="basic-cross green bl"></span>
+    <span class="basic-cross green br"></span>
+    <!--QUOTES_WALL-->
+  </div>
+</section>
+
+<!-- ---------------- SUPPORTERS ---------------- -->
+<section class="supporters" id="supporters">
+  <div class="section-head">
+    <span class="section-micro">+ Supporters</span>
+    <span class="section-eyebrow">A coalition, left to right.</span>
+    <h2>Backed by a cross&#8209;party coalition of think tanks and campaigners.</h2>
+  </div>
+  <div class="supporter-list">
+    <div class="supporter ours">
+      <span class="supporter-mark" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path fill-rule="evenodd" clip-rule="evenodd"
+            d="M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 178.639L86.3961 120.713ZM183.277 23.7559L130.672 76.4024L122.954 69.4697L171.414 20.9881L183.277 23.7559Z"
+            fill="#0A4938"/>
+        </svg>
+      </span>
+      <span class="supporter-name">Centre for British Progress</span>
+    </div>
+    <div class="supporter"><span class="supporter-mark mark-text" aria-hidden="true">CFC</span><span class="supporter-name">Centre for Cities</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/clt-network.svg" alt="" loading="lazy" /></span><span class="supporter-name">Community Land Trust Network</span></div>
+    <div class="supporter"><span class="supporter-mark mark-text" aria-hidden="true">GGF</span><span class="supporter-name">Good Growth Foundation</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/green-alliance.svg" alt="" loading="lazy" /></span><span class="supporter-name">Green Alliance</span></div>
+    <div class="supporter"><span class="supporter-mark mark-text" aria-hidden="true">IPPR</span><span class="supporter-name">IPPR North</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/labour-together.svg" alt="" loading="lazy" /></span><span class="supporter-name">Labour Together</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/nesta.svg" alt="" loading="lazy" /></span><span class="supporter-name">Nesta</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/new-economics-foundation.png" alt="" loading="lazy" /></span><span class="supporter-name">New Economics Foundation</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/sustrans.png" alt="" loading="lazy" /></span><span class="supporter-name">Sustrans</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/tony-blair-institute.svg" alt="" loading="lazy" /></span><span class="supporter-name">Tony Blair Institute</span></div>
+    <div class="supporter"><span class="supporter-mark mark-img" aria-hidden="true"><img src="./supporters/yimby-alliance.png" alt="" loading="lazy" /></span><span class="supporter-name">YIMBY Alliance</span></div>
+  </div>
+</section>
+
+<!-- ---------------- INTERNATIONAL ---------------- -->
+<section class="international" id="international">
+  <div class="section-head">
+    <span class="section-micro">+ International</span>
+    <span class="section-eyebrow">The idea is travelling.</span>
+    <h2>Street&#8209;level voting around the world.</h2>
+  </div>
+  <div class="intl-grid">
+    <span class="basic-cross tl"></span>
+    <span class="basic-cross tr"></span>
+    <span class="basic-cross bl"></span>
+    <span class="basic-cross br"></span>
+
+    <div class="intl-card">
+      <header class="intl-head">
+        <span class="intl-place">New Zealand</span>
+        <span class="intl-stamp">NZ</span>
+      </header>
+      <h3>ACT proposes street-level upzoning</h3>
+      <p>A proposal to let streets vote to allow greater density on their own road.</p>
+    </div>
+    <div class="intl-card">
+      <header class="intl-head">
+        <span class="intl-place">Ontario, Canada</span>
+        <span class="intl-stamp">CA</span>
+      </header>
+      <h3>Ontario Liberals, 2022 housing platform</h3>
+      <p>Street voting was included as a formal plank of the provincial housing offer.</p>
+    </div>
+    <div class="intl-card">
+      <header class="intl-head">
+        <span class="intl-place">Hawaii, USA</span>
+        <span class="intl-stamp">US</span>
+      </header>
+      <h3>Block-level density votes</h3>
+      <p>State Senator Stanley Chang has sponsored legislation to allow blocks to vote on density.</p>
+    </div>
+    <div class="intl-card">
+      <header class="intl-head">
+        <span class="intl-place">Ireland</span>
+        <span class="intl-stamp">IE</span>
+      </header>
+      <h3>Dublin interest</h3>
+      <p>Former Lord Mayor Andrew Montague has backed street votes as one route out of the housing shortage.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ---------------- CONTACT / CTA ---------------- -->
+<section class="contact-section" id="contact">
+  <div class="item-newsletter">
+    <span class="contact-heading">Street Votes Updates</span>
+    <h3>Get new research and briefings as they’re published.</h3>
+    <form class="newsletter-form" id="newsletter-form">
+      <input type="email" name="email" placeholder="your@email.com" aria-label="Email address" required />
+      <button class="main-button" type="submit">Subscribe</button>
+    </form>
+  </div>
+  <div class="item-contact">
+    <span class="contact-heading light">Get involved</span>
+    <h3>Building more homes begins with giving streets a vote.</h3>
+    <p>For research partnerships, policy briefings, or if you’d like to help the Centre for British Progress put street votes on the statute book — get in touch.</p>
+    <div class="contact-buttons">
+      <a class="main-button outline" href="mailto:contact@britishprogress.org">Email us</a>
+      <a class="main-button outline" href="https://yimbyalliance.org/street-votes-faq/" target="_blank" rel="noopener">Read the FAQ</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">&copy; 2026 Centre for British Progress</div>
+  <div class="footer-right">
+    <a href="https://britishprogress.org" target="_blank" rel="noopener">britishprogress.org</a>
+    <a href="https://twitter.com/BritishProgress" target="_blank" rel="noopener">@BritishProgress</a>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+</body>
+</html>

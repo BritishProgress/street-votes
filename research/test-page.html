@@ -1,0 +1,460 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Test — CBP Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;700&family=Inter+Tight:wght@550&family=Merriweather:wght@300&display=swap" />
+<style>
+:root {
+  --paper:#FFFBEA; --paper-alt:#FFFDF4; --paper-cream:#F9F1D8;
+  --paper-border:#F3EED8; --paper-border-alt:#EBE2CC;
+  --ink:#293131; --ink-muted:#4E6464; --ink-soft:#6A9393; --ink-border:#8EB2B2;
+  --green-dark:#0A4938; --green-darker:#07140A; --green-mid:#3A8D5D; --green-hover:#226B4B; --green-neon:#81F494;
+  --blue-dark:#083D77; --blue-mid:#298EF9; --blue-soft:#80B7F4; --blue-xsoft:#9CC4FA;
+  --orange:#FE9F1C;
+  --font-sans:"Inter",Arial,"Helvetica Neue",Helvetica,sans-serif;
+  --font-display:"Inter Tight",sans-serif;
+  --font-serif:"Merriweather",Georgia,serif;
+  --column-quantity:54;
+  --mobile-column-quantity:24;
+  --column-width:calc(100vw / var(--column-quantity));
+}
+@media (max-width:768px){:root{--column-width:calc(100vw / var(--mobile-column-quantity));}}
+
+*{box-sizing:border-box;}
+html{font-size:18px;line-height:32px;background:var(--paper);-webkit-font-smoothing:antialiased;}
+body{margin:0;font-family:var(--font-sans);color:var(--ink);}
+@media (max-width:1024px){body{font-size:15px;line-height:24px;}}
+a{color:currentColor;text-decoration-color:var(--orange);text-underline-offset:2px;text-decoration-thickness:1px;}
+::selection{background:var(--orange);}
+h1,h2,h3{margin:0;}
+
+/* HEADER */
+header{
+  display:flex;justify-content:space-between;align-items:center;
+  background:var(--paper);padding:26.5px 45px;height:80px;
+  border-bottom:1px solid var(--ink);
+  position:sticky;top:0;z-index:500;
+}
+.logo{display:flex;align-items:center;gap:18px;text-decoration:none;color:var(--ink);
+  font-family:var(--font-display);font-weight:550;font-size:clamp(1rem,.8143rem + .7619vw,1.5rem);}
+.logo-svg{width:40px;height:40px;}
+.logo h1{font-family:var(--font-display)!important;font-weight:550!important;
+  font-size:clamp(1rem,.8143rem + .7619vw,1.5rem)!important;margin:0!important;}
+nav ul{list-style:none;display:flex;gap:25px;margin:0;padding:0;}
+nav a{color:var(--green-dark);text-decoration:none;font-weight:300;font-size:16px;letter-spacing:1%;}
+nav a:hover{border-bottom:1px solid var(--orange);}
+
+/* HERO */
+section.hero{position:relative;aspect-ratio:60/33;background:var(--green-dark);overflow:hidden;}
+.hero-grid-layer{position:absolute;inset:0;display:grid;
+  grid-template-columns:repeat(60,minmax(0,1fr));
+  grid-template-rows:repeat(33,minmax(0,1fr));z-index:2;}
+.hero-half-bc{display:none;}
+.grid-line{position:absolute;background:var(--green-mid);z-index:1;opacity:.8;}
+.grid-line.horizontal{height:2px;width:50%;background:linear-gradient(90deg,var(--green-mid),var(--green-mid) 80%,transparent);}
+.grid-line.vertical{width:1px;height:100%;top:0;}
+.main-background-image{grid-column:30 / span 28;grid-row:3 / span 28;position:relative;z-index:2;}
+.main-background-image svg{
+  width:100%;height:100%;filter:invert(1) brightness(.8);mix-blend-mode:color-dodge;opacity:.95;
+}
+.image-card{grid-column:18 / span 11;grid-row:4 / span 9;
+  background:var(--paper-alt);border:2px solid var(--green-mid);z-index:10;
+  display:flex;align-items:center;justify-content:center;padding:10px;}
+.image-card svg{width:100%;height:100%;opacity:.9;}
+.text-card{grid-column:3 / span 26;grid-row:22 / span 8;
+  border:2px solid var(--green-mid);background:var(--green-dark);z-index:10;
+  padding:24px 32px;display:flex;align-items:center;}
+.main-title{font-family:var(--font-sans);font-size:clamp(2.375rem,1.7714rem + 2.4762vw,4rem);
+  font-weight:200;line-height:125%;letter-spacing:-.02em;color:#FFFDF4;font-stretch:120%;margin:0;}
+
+.cross-hero-image,.cross-hero-text{position:relative;z-index:16;
+  width:calc(100vw / 60 * 2.2);height:calc(100vw / 60 * 2.2);
+  background:no-repeat center/100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50,10 L50,90 M10,50 L90,50' stroke='rgba(248,240,212,.7)' stroke-width='6'/%3E%3C/svg%3E");}
+.cross-hero-image{grid-column:28;grid-row:3;transform:translate(calc(100vw/60*-.055),calc(100vw/60*-.1));}
+.cross-hero-text{grid-column:3;grid-row:30;width:calc(100vw/60*1.5);height:calc(100vw/60*1.5);
+  transform:translate(calc(100vw/60*-.7),calc(100vw/60*-.75));}
+
+/* RESEARCH SECTION */
+.research{padding:calc(var(--column-width)*2) calc(var(--column-width)*3) 0;}
+.research-header{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:20px;}
+.sub-title h2{color:var(--green-dark);font-weight:300;font-size:clamp(1rem,.8rem + 1vw,1.625rem);line-height:100%;letter-spacing:normal;}
+.section-eyebrow{font-size:12px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:10%;}
+
+.research-grid{
+  position:relative;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+  border:.5px solid var(--paper-border);
+  background-image:
+    linear-gradient(to right, var(--paper-border) .5px, transparent .5px),
+    linear-gradient(to bottom, var(--paper-border) .5px, transparent .5px);
+  background-size:calc(100% / var(--column-quantity)) 100%;
+}
+.research-card{
+  background:var(--paper);border:.5px solid var(--paper-border);padding:15px;
+  display:flex;flex-direction:column;text-decoration:none;color:var(--ink);
+  transition:background-color .2s ease-in-out;cursor:pointer;gap:12px;
+  min-height:400px;
+}
+.research-card:hover{background:#fff;}
+.research-card.highlighted-card{background:var(--paper-alt);}
+.research-card.large-card{grid-column:span 2;grid-row:span 2;}
+.research-card.std-card{grid-column:span 1;grid-row:span 1;}
+
+.content-type{align-self:flex-start;border:1px solid var(--ink-border);color:var(--ink-soft);
+  padding:6px 10px;font-size:clamp(.5rem,.4071rem + .381vw,.75rem);text-transform:uppercase;letter-spacing:10%;line-height:1;}
+.research-card h3{font-family:var(--font-sans);font-weight:300;line-height:120%;color:var(--ink-muted);
+  font-size:clamp(.75rem,.6107rem + .5714vw,1.125rem);margin:0;}
+.research-card.large-card h3{font-size:clamp(1.375rem,1.2357rem + .5714vw,1.75rem);color:var(--ink-muted);}
+.research-card p{margin:0;color:var(--ink-muted);font-size:clamp(.75rem,.6011rem + .3107vw,1rem);line-height:150%;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden;}
+.research-image{width:100%;aspect-ratio:1;background:var(--paper);display:flex;align-items:center;justify-content:center;}
+.research-image svg{width:80%;height:80%;}
+.research-card.large-card .research-content{display:flex;flex-direction:row;gap:25px;flex:1;}
+.research-card.large-card .research-image{max-width:50%;}
+.research-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:8px;}
+.research-meta{display:flex;flex-direction:column;gap:2px;color:var(--ink-muted);font-size:14px;font-weight:300;line-height:120%;letter-spacing:2%;}
+.tag{display:inline-flex;border:1px solid var(--ink-border);color:var(--ink-soft);padding:6px 10px;
+  font-size:clamp(.5rem,.4071rem + .381vw,.75rem);text-transform:uppercase;letter-spacing:5%;line-height:1;}
+
+/* + cross markers on outer grid corners */
+.basic-cross{position:absolute;width:calc(var(--column-width)*1.1);height:calc(var(--column-width)*1.1);
+  transform:translate(calc(var(--column-width) * -.51),calc(var(--column-width) * -.53));
+  background:no-repeat center/100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 25 26' fill='none'%3E%3Cpath d='M12 25.89V.89M0 12.89L25 12.89' stroke='%236A9393' stroke-width='2'/%3E%3C/svg%3E");z-index:5;}
+.basic-cross.tl{top:0;left:0;}
+.basic-cross.tr{top:0;left:100%;}
+.basic-cross.bl{top:100%;left:0;}
+.basic-cross.br{top:100%;left:100%;}
+.blue-cross{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none'%3E%3Cpath d='M12.5 25.64V.64M.5 12.64L25.5 12.64' stroke='%239CC4FA' stroke-width='2'/%3E%3C/svg%3E");}
+
+/* OVERVIEW */
+.overview{padding:calc(var(--column-width)*2) calc(var(--column-width)*3);border-top:.5px solid var(--paper-border);border-bottom:.5px solid var(--paper-border);background:var(--paper);}
+.overview h2{font-family:var(--font-sans);font-weight:300;font-size:clamp(1.175rem,.9rem + .6vw,2rem);line-height:125%;color:var(--ink);}
+.overview p{max-width:920px;font-size:clamp(.75rem,.533rem + .48vw,1.125rem);color:var(--ink-muted);line-height:150%;}
+
+/* SECTION DIVIDER */
+.section-divider{position:relative;height:calc(var(--column-width)*2);background:var(--paper);
+  padding:0 calc(var(--column-width)*3);}
+.section-divider .basic-cross{position:absolute;}
+
+/* UK DAY ONE */
+.ukdayone{position:relative;background:var(--blue-dark);color:#fff;padding:calc(var(--column-width)*2) calc(var(--column-width)*3);overflow:hidden;}
+.ukdayone-grid{display:grid;grid-template-columns:repeat(var(--column-quantity),minmax(0,1fr));grid-template-rows:repeat(20,minmax(0,1fr));aspect-ratio:var(--column-quantity)/20;position:relative;}
+.ukdayone-description{grid-column:21/span 33;grid-row:4/span 10;position:relative;z-index:2;display:flex;flex-direction:column;gap:25px;justify-content:center;}
+.ukdayone-description h2{font-family:var(--font-sans);font-weight:200;font-size:clamp(1rem,.6286rem + 1.5238vw,2rem);line-height:130%;color:#FFFBEA;letter-spacing:-.02em;}
+.ukdayone-description p{font-size:clamp(1rem,.8rem + .3vw,1.25rem);color:#FFFBEA;line-height:150%;font-weight:300;}
+.uk-logo{display:flex;align-items:center;gap:9px;color:#FFFBEA;font-weight:300;font-size:clamp(1rem,.9071rem + .381vw,1.25rem);letter-spacing:-.02em;}
+.uk-logo svg{height:30px;width:25px;}
+.d-shape{grid-column:1/span 20;grid-row:2/span 17;position:relative;z-index:1;display:flex;align-items:center;justify-content:center;}
+.d-shape svg{width:100%;height:100%;}
+
+/* CONTACT / NEWSLETTER */
+.contact-section{background:var(--green-dark);color:#fff;position:relative;
+  display:grid;grid-template-columns:repeat(var(--column-quantity),minmax(0,1fr));grid-template-rows:repeat(11,minmax(0,1fr));
+}
+.item-newsletter{grid-column:1/span 25;grid-row:1/span 11;background:var(--paper);color:var(--ink);
+  padding:30px calc(var(--column-width)*2);display:flex;flex-direction:column;gap:22px;justify-content:center;
+  border-top:.5px solid var(--green-mid);}
+.item-contact{grid-column:37/span 29;grid-row:1/span 11;border:.5px solid var(--green-mid);
+  padding:30px calc(var(--column-width)*2);display:flex;flex-direction:column;gap:14px;justify-content:center;}
+.contact-heading{color:var(--green-dark);text-transform:uppercase;font-weight:700;font-size:clamp(.5rem,.3607rem + .5714vw,.875rem);letter-spacing:3%;line-height:105%;}
+.contact-heading.light{color:#FFFBEA;}
+.item-newsletter h3{font-weight:300;font-size:clamp(.875rem,.6429rem + .9524vw,1.5rem);line-height:120%;color:var(--ink);}
+.newsletter-form{display:flex;gap:12px;align-items:center;}
+.newsletter-form input{flex:1;background:transparent;border:0;border-bottom:1px solid var(--ink);padding:6px 10px;font-family:Arial;font-size:14.9px;color:var(--ink);outline:none;}
+.main-button{display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 25px;
+  background:var(--green-dark);color:var(--paper-cream);border:1px solid transparent;font-family:var(--font-sans);
+  font-size:clamp(.5625rem,.4464rem + .4762vw,.875rem);font-weight:700;text-transform:uppercase;letter-spacing:5%;line-height:1;cursor:pointer;}
+.main-button:hover{background:var(--green-darker);}
+.item-contact p{font-size:clamp(.875rem,.6429rem + .3524vw,1.125rem);line-height:150%;color:#fff;}
+.contact-email{color:var(--green-neon);text-decoration:none;border-bottom:1px solid var(--orange);}
+
+/* FOOTER */
+footer{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:var(--paper);
+  padding:29px calc(var(--column-width)*2);font-size:clamp(.5rem,.4071rem + .381vw,.75rem);font-weight:300;
+  line-height:120%;letter-spacing:10%;text-transform:uppercase;max-height:80px;}
+.footer-right{display:flex;align-items:center;gap:92px;}
+.footer-right a{color:var(--paper);text-decoration:none;}
+.social{display:flex;gap:20px;}
+.social a{color:var(--paper);}
+
+/* util illustrations (pure SVG, no external assets) */
+.illus{display:block;}
+.illus.beige path,.illus.beige line,.illus.beige circle,.illus.beige rect,.illus.beige polyline{stroke:#293131;fill:none;stroke-width:1;}
+
+@media (max-width:768px){
+  header{padding:14px;height:50px;}
+  .logo-svg{width:28px;height:28px;}
+  .logo h1{font-size:18px!important;}
+  nav ul{display:none;}
+  section.hero{aspect-ratio:var(--mobile-column-quantity)/33;height:525px;}
+  .hero-grid-layer{grid-template-columns:repeat(var(--mobile-column-quantity),minmax(0,1fr));}
+  .image-card,.hero-half-bc,.cross-hero-image{display:none;}
+  .text-card{grid-column:3/span 20;grid-row:22/span 8;}
+  .main-title{font-size:38px;}
+  .research{padding:12px 16px;}
+  .research-grid{grid-template-columns:repeat(var(--mobile-column-quantity),minmax(0,1fr));}
+  .research-card.large-card{grid-column:span 24;grid-row:span 18;}
+  .research-card.std-card{grid-column:span 12;grid-row:span 14;}
+  .research-card.row-card{grid-column:span 24;flex-direction:column;}
+  .ukdayone{padding:30px 16px;}
+  .ukdayone-grid{display:flex;flex-direction:column;gap:20px;}
+  .ukdayone-description{grid-column:initial;grid-row:initial;}
+  .d-shape{display:none;}
+  .contact-section{grid-template-columns:1fr;grid-template-rows:auto auto;}
+  .item-newsletter,.item-contact{grid-column:1;grid-row:auto;padding:25px 20px;}
+  footer{flex-direction:column;gap:16px;text-align:center;padding:20px 16px;}
+  .footer-right{gap:20px;}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#">
+    <span class="logo-svg">
+      <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 178.639L86.3961 120.713ZM183.277 23.7559L130.672 76.4024L122.954 69.4697L171.414 20.9881L183.277 23.7559Z"
+          fill="#283131"/>
+      </svg>
+    </span>
+    <h1>Centre for British Progress</h1>
+  </a>
+  <nav>
+    <ul>
+      <li><a href="#">Research</a></li>
+      <li><a href="#">UK Day One</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Opportunities</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#">Search</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-grid-layer">
+    <!-- blueprint illustration: stylised wind turbine -->
+    <div class="main-background-image">
+      <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#fff" stroke-width="1.5">
+        <!-- tower -->
+        <path d="M248 460 L244 250 L256 250 L252 460 Z" />
+        <!-- nacelle -->
+        <ellipse cx="250" cy="240" rx="26" ry="14" />
+        <!-- hub -->
+        <circle cx="270" cy="240" r="8" />
+        <!-- blades -->
+        <path d="M270 240 L445 170 L430 195 L270 248 Z" />
+        <path d="M270 240 L140 360 L160 380 L275 250 Z" />
+        <path d="M270 240 L280 55 L310 65 L278 238 Z" />
+        <!-- reference circle -->
+        <circle cx="270" cy="240" r="200" opacity=".4" />
+        <!-- construction lines -->
+        <line x1="270" y1="40" x2="270" y2="440" opacity=".35" />
+        <line x1="70" y1="240" x2="470" y2="240" opacity=".35" />
+        <!-- annotation dashes -->
+        <line x1="270" y1="240" x2="440" y2="160" stroke-dasharray="4 3" opacity=".5" />
+      </svg>
+    </div>
+
+    <div class="hero-half-bc"></div>
+
+    <div class="image-card">
+      <svg viewBox="0 0 200 200" fill="none" stroke="#3a8d5d" stroke-width="1.2">
+        <path d="M98 180 L95 100 L105 100 L102 180 Z" />
+        <ellipse cx="100" cy="95" rx="12" ry="6" />
+        <path d="M112 95 L188 60 L180 74 L112 99 Z" />
+        <path d="M112 95 L44 145 L54 156 L113 100 Z" />
+        <path d="M112 95 L120 12 L134 18 L115 96 Z" />
+      </svg>
+    </div>
+
+    <div class="cross-hero-image"></div>
+
+    <div class="text-card">
+      <h2 class="main-title">Shaping an era of<br/>British progress</h2>
+    </div>
+
+    <div class="cross-hero-text"></div>
+  </div>
+</section>
+
+<section class="research">
+  <div class="research-header">
+    <div class="sub-title"><h2>Spotlight Research</h2></div>
+    <span class="section-eyebrow">Latest</span>
+  </div>
+
+  <div class="research-grid">
+    <span class="basic-cross tl"></span>
+    <span class="basic-cross tr"></span>
+    <span class="basic-cross bl"></span>
+    <span class="basic-cross br"></span>
+
+    <a class="research-card large-card highlighted-card" href="#">
+      <span class="content-type">Briefing</span>
+      <div class="research-content">
+        <div class="research-image">
+          <svg viewBox="0 0 300 300" class="illus beige" xmlns="http://www.w3.org/2000/svg" stroke="#293131" stroke-width="1" fill="none">
+            <rect x="40" y="90" width="220" height="180" />
+            <rect x="60" y="120" width="30" height="40" />
+            <rect x="110" y="120" width="30" height="40" />
+            <rect x="160" y="120" width="30" height="40" />
+            <rect x="210" y="120" width="30" height="40" />
+            <rect x="60" y="180" width="30" height="40" />
+            <rect x="110" y="180" width="30" height="40" />
+            <rect x="160" y="180" width="30" height="40" />
+            <rect x="210" y="180" width="30" height="40" />
+            <polyline points="30,90 150,30 270,90" />
+            <rect x="130" y="230" width="40" height="40" />
+          </svg>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px;flex:1;max-width:50%;">
+          <h3>The next big lever: street votes</h3>
+          <p>A new mechanism to unlock housing at neighbourhood scale. This briefing argues that street-level democratic votes can deliver gentle density across Britain's terraces without sacrificing character or consent.</p>
+          <div class="research-bottom">
+            <div class="research-meta">
+              <span>21 April 2026</span>
+              <span>Anna Weatherington</span>
+            </div>
+            <span class="tag">Housing</span>
+          </div>
+        </div>
+      </div>
+    </a>
+
+    <a class="research-card std-card" href="#">
+      <span class="content-type">Report</span>
+      <div class="research-image">
+        <svg viewBox="0 0 200 200" class="illus beige" xmlns="http://www.w3.org/2000/svg" stroke="#293131" stroke-width="1" fill="none">
+          <path d="M30 170 L30 90 L80 60 L130 90 L130 170 Z" />
+          <line x1="55" y1="170" x2="55" y2="125" />
+          <line x1="105" y1="170" x2="105" y2="125" />
+          <path d="M130 170 L170 170 L170 100 L140 100" />
+          <line x1="150" y1="170" x2="150" y2="140" />
+        </svg>
+      </div>
+      <h3>Speeding up grid connections</h3>
+      <div class="research-bottom">
+        <span class="research-meta"><span>18 Mar 2026</span></span>
+        <span class="tag">Energy</span>
+      </div>
+    </a>
+
+    <a class="research-card std-card" href="#">
+      <span class="content-type">Briefing</span>
+      <div class="research-image">
+        <svg viewBox="0 0 200 200" class="illus beige" xmlns="http://www.w3.org/2000/svg" stroke="#293131" stroke-width="1" fill="none">
+          <rect x="35" y="50" width="130" height="100" />
+          <line x1="35" y1="80" x2="165" y2="80" />
+          <circle cx="60" cy="115" r="10" />
+          <rect x="85" y="100" width="70" height="30" />
+          <line x1="35" y1="150" x2="165" y2="150" />
+          <line x1="50" y1="170" x2="150" y2="170" />
+        </svg>
+      </div>
+      <h3>Rates and Wrongs: tax cliff edges</h3>
+      <div class="research-bottom">
+        <span class="research-meta"><span>02 Mar 2026</span></span>
+        <span class="tag">Tax</span>
+      </div>
+    </a>
+
+    <a class="research-card std-card" href="#">
+      <span class="content-type">Paper</span>
+      <div class="research-image">
+        <svg viewBox="0 0 200 200" class="illus beige" xmlns="http://www.w3.org/2000/svg" stroke="#293131" stroke-width="1" fill="none">
+          <circle cx="100" cy="100" r="70" />
+          <path d="M60 100 C70 70 130 70 140 100 C130 130 70 130 60 100 Z" />
+          <circle cx="100" cy="100" r="12" />
+          <line x1="100" y1="30" x2="100" y2="170" stroke-dasharray="3 3" />
+          <line x1="30" y1="100" x2="170" y2="100" stroke-dasharray="3 3" />
+        </svg>
+      </div>
+      <h3>Britain's AI for Science strategy</h3>
+      <div class="research-bottom">
+        <span class="research-meta"><span>14 Feb 2026</span></span>
+        <span class="tag">Science</span>
+      </div>
+    </a>
+
+    <a class="research-card std-card" href="#">
+      <span class="content-type">Briefing</span>
+      <div class="research-image">
+        <svg viewBox="0 0 200 200" class="illus beige" xmlns="http://www.w3.org/2000/svg" stroke="#293131" stroke-width="1" fill="none">
+          <rect x="30" y="60" width="140" height="90" />
+          <line x1="30" y1="90" x2="170" y2="90" />
+          <rect x="50" y="105" width="40" height="30" />
+          <rect x="110" y="105" width="40" height="30" />
+          <path d="M100 60 L100 40 L80 40 L80 60" />
+        </svg>
+      </div>
+      <h3>A contributory migration system</h3>
+      <div class="research-bottom">
+        <span class="research-meta"><span>22 Jan 2026</span></span>
+        <span class="tag">Migration</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="overview">
+  <h2>Who We Are</h2>
+  <p>We are a non-partisan think tank accelerating and shaping an era of British growth and progress. We work with ministers, officials, scientists and founders to publish high-leverage ideas and turn them into policy.</p>
+</section>
+
+<section class="ukdayone">
+  <div class="ukdayone-grid">
+    <div class="d-shape">
+      <svg viewBox="0 0 280 320" fill="none" stroke="#FFFBEA" stroke-width="1" xmlns="http://www.w3.org/2000/svg">
+        <path d="M40 40 L40 280 L150 280 C220 280 260 230 260 160 C260 90 220 40 150 40 Z" />
+        <path d="M80 80 L80 240 L150 240 C200 240 220 200 220 160 C220 120 200 80 150 80 Z" />
+        <line x1="40" y1="160" x2="260" y2="160" stroke-dasharray="3 3" opacity=".5" />
+        <circle cx="150" cy="160" r="6" />
+      </svg>
+    </div>
+    <div class="ukdayone-description">
+      <div class="uk-logo">
+        <svg viewBox="0 0 25 30" fill="none" stroke="#FFFBEA" stroke-width="1.2"><path d="M3 3 L3 27 L14 27 C21 27 22 22 22 15 C22 8 21 3 14 3 Z"/></svg>
+        UK Day One
+      </div>
+      <h2>The Centre for British Progress grew out of UK Day One, an election-year project to crowdsource policies for growth from the UK's science, technology and innovation communities. <a href="#" style="text-decoration-color:var(--orange);">Learn more about UK Day One.</a></h2>
+    </div>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="item-newsletter">
+    <span class="contact-heading">Research Updates</span>
+    <h3>Stay up to date with our research</h3>
+    <form class="newsletter-form" onsubmit="event.preventDefault();">
+      <input type="email" placeholder="Your email" />
+      <button class="main-button" type="submit">Submit</button>
+    </form>
+  </div>
+  <div class="item-contact">
+    <span class="contact-heading light">Get in touch</span>
+    <p>For more information about our initiatives, partnerships, or support, get in touch with us at <a class="contact-email" href="mailto:contact@britishprogress.org">contact@britishprogress.org</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-left">© 2026 Centre for British Progress</div>
+  <div class="footer-right">
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms</a>
+    <div class="social">
+      <a href="#">X</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Bluesky</a>
+    </div>
+    <span>Website design by Studio Ex Uno</span>
+  </div>
+</footer>
+
+</body>
+</html>

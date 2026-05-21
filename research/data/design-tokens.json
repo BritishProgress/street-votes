@@ -1,0 +1,3976 @@
+[
+  {
+    "url": "https://britishprogress.org",
+    "label": "home",
+    "title": "Centre for British Progress",
+    "design": {
+      "documentRoot": {
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "lineHeight": "32px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "letterSpacing": "normal"
+      },
+      "sampleElements": {},
+      "headings": {
+        "h1": [
+          {
+            "text": "Centre for British Progress",
+            "classes": "",
+            "fontFamily": "\"Inter Tight\", sans-serif",
+            "fontSize": "25.6288px",
+            "fontWeight": "550",
+            "lineHeight": "70px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 49)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h2": [
+          {
+            "text": "Shaping an era of British progress",
+            "classes": "main-title",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "54.8575px",
+            "fontWeight": "200",
+            "lineHeight": "68.5719px",
+            "letterSpacing": "-2%",
+            "color": "rgb(255, 253, 244)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Spotlight Research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "25.9708px",
+            "fontWeight": "300",
+            "lineHeight": "25.9708px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Spotlight Research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "25.9708px",
+            "fontWeight": "300",
+            "lineHeight": "25.9708px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Who We Are",
+            "classes": "overview-card-header",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "25.9708px",
+            "fontWeight": "300",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 49)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "The Centre for British Progress grew out of UK Day One, an election-year project to crowdsource policies for growth from",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "30.6px",
+            "fontWeight": "300",
+            "lineHeight": "38.25px",
+            "letterSpacing": "normal",
+            "color": "rgb(255, 251, 234)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h3": [
+          {
+            "text": "The next big lever: street votes",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "30.4708px",
+            "fontWeight": "300",
+            "lineHeight": "36.5649px",
+            "letterSpacing": "normal",
+            "color": "rgb(78, 100, 100)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Speeding Up Grid Connections to Lower Bills and Deliver Growth",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "19.2208px",
+            "fontWeight": "300",
+            "lineHeight": "23.0649px",
+            "letterSpacing": "normal",
+            "color": "rgb(78, 100, 100)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Rates and Wrongs: Fixing UK Tax Cliff Edges and Tapers",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "19.2208px",
+            "fontWeight": "300",
+            "lineHeight": "23.0649px",
+            "letterSpacing": "normal",
+            "color": "rgb(78, 100, 100)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Making the most of Britain's AI for Science strategy",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "19.2208px",
+            "fontWeight": "300",
+            "lineHeight": "23.0649px",
+            "letterSpacing": "normal",
+            "color": "rgb(78, 100, 100)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "A contributory migration system for Britain",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "19.2208px",
+            "fontWeight": "300",
+            "lineHeight": "23.0649px",
+            "letterSpacing": "normal",
+            "color": "rgb(78, 100, 100)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h4": [],
+        "h5": [],
+        "h6": []
+      },
+      "links": [
+        {
+          "href": "/",
+          "text": "Centre for British Progress",
+          "classes": "logo",
+          "fontFamily": "\"Inter Tight\", sans-serif",
+          "fontSize": "25.6288px",
+          "fontWeight": "550",
+          "color": "rgb(41, 49, 49)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/about",
+          "text": "About",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/opportunities",
+          "text": "Opportunities",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/contact",
+          "text": "Contact",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "#",
+          "text": "Search",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "buttons": [
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "burger-menu ",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(239, 239, 239)",
+          "padding": "1px 6px",
+          "border": "2px outset rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "none"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        }
+      ],
+      "nav": {
+        "tag": "header",
+        "classes": "",
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(255, 251, 234)",
+        "padding": "26.5px 45px",
+        "height": "80px",
+        "position": "sticky",
+        "display": "flex",
+        "innerHTML": "<a class=\"logo\" href=\"/\"><span class=\"logo-svg __className_84aefc\"><svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 178.639L86.3961 120.713ZM183.277 23.7559L130.672 76.4024L122.954 69.4697L171.414 20.9881L183.277 23.7559Z\" fill=\"#283131\"></path></svg></span><h1>Centre for British Progress</h1></a><nav class=\"desktop-nav \"><ul><li class=\"\"><a href=\"/research\">Research</a></li><li class=\"\"><a href=\"/uk-day-one\">UK Day One</a></li><li class=\"\"><a href=\"/about\">About</a></li><li class=\"\"><a href=\"/opportunities\">Opportunities</a></li><li class=\"\"><a href=\"/contact\">Contact</a></li><li id=\"search-container\" class=\"\" style=\"width: auto;\"><a href=\"#\" id=\"search-link\" class=\"\">Search</a><div id=\"search-input-container\"><button id=\"close-search-button\" aria-label=\"Close search\"><svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg></button><input placeholder=\"Search\" class=\"header-input\" type=\"text\" style=\"\"><button id=\"search-button\" aria-label=\"Search\"><svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg></button></div></li></ul></nav><button class=\"burger-menu \" aria-label=\"Open navigation menu\" aria-expanded=\"false\"><div></div><div></div><div></div></button><nav class=\"mobile-nav \"><ul><li class=\"\"><a href=\""
+      },
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(255, 251, 234)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(41, 49, 49)",
+        "rgb(41, 49, 49)",
+        "rgb(10, 73, 56)",
+        "rgb(47, 79, 79)",
+        "rgb(47, 79, 79) rgb(47, 79, 79) rgb(10, 73, 56)",
+        "rgb(239, 239, 239)",
+        "rgb(58, 141, 93)",
+        "rgba(0, 0, 0, 0)",
+        "rgb(255, 253, 244)",
+        "rgb(243, 238, 216)",
+        "rgb(106, 147, 147)",
+        "rgb(142, 178, 178)",
+        "rgb(78, 100, 100)",
+        "rgb(255, 255, 255) rgb(243, 238, 216) rgb(243, 238, 216)",
+        "rgb(41, 49, 49) rgb(41, 49, 49) rgb(243, 238, 216)",
+        "rgb(8, 61, 119)",
+        "rgb(255, 253, 246)",
+        "rgb(104, 177, 253)",
+        "rgb(41, 142, 249)",
+        "rgb(58, 141, 93) rgb(255, 255, 255) rgb(255, 255, 255)",
+        "rgb(41, 49, 49) rgb(41, 49, 49) rgb(10, 73, 56)",
+        "rgb(58, 141, 93) rgb(255, 255, 255)",
+        "rgb(249, 241, 216)",
+        "rgb(129, 244, 149)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(255, 255, 255) rgb(58, 141, 93)"
+      ],
+      "fontFamilies": [
+        "\"Times New Roman\"",
+        "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "\"Inter Tight\", sans-serif",
+        "\"Inter Tight\", \"Inter Tight Fallback\"",
+        "Arial"
+      ],
+      "fontSizes": [
+        "54.8575px",
+        "35.3142px",
+        "32.76px",
+        "30.6px",
+        "30.4708px",
+        "25.9708px",
+        "25.6288px",
+        "23.7208px",
+        "21.8142px",
+        "19.2208px",
+        "18.8788px",
+        "18px",
+        "16.506px",
+        "16px",
+        "15.2939px",
+        "15.0642px",
+        "14.8925px",
+        "14.7208px",
+        "14px",
+        "13.3333px",
+        "12.8142px",
+        "12.3098px",
+        "12px"
+      ],
+      "fontWeights": [
+        "400",
+        "550",
+        "300",
+        "200",
+        "700",
+        "600"
+      ],
+      "allClasses": [
+        "__variable_f367f3",
+        "__variable_c59aa5",
+        "logo",
+        "logo-svg",
+        "__className_84aefc",
+        "desktop-nav",
+        "header-input",
+        "burger-menu",
+        "mobile-nav",
+        "home-page",
+        "hero",
+        "hero-gradient",
+        "hero-grid-layer",
+        "cross-hero-image",
+        "image-card",
+        "hero-card",
+        "cross-hero-text",
+        "text-card",
+        "main-title",
+        "main-background-image",
+        "grid-line",
+        "horizontal",
+        "vertical",
+        "hero-half-bc",
+        "research",
+        "research-header",
+        "sub-title-container",
+        "undefined",
+        "hide-desktop",
+        "section-title",
+        "sub-title",
+        "hide-mobile",
+        "grid-container",
+        "research-grid",
+        "basic-cross",
+        "research-grid-overlay",
+        "grid-cell",
+        "research-card",
+        "large-card",
+        "card-article",
+        "research-content-type",
+        "research-content",
+        "research-image-content",
+        "invert-image",
+        "research-meta",
+        "research-date",
+        "research-authors",
+        "author-container",
+        "research-image-meta",
+        "research-card-description",
+        "research-bottom",
+        "research-tags",
+        "research-tag",
+        "research-grid-bc",
+        "home-extra-bc",
+        "grid-overlay",
+        "about-overview",
+        "overview-grid",
+        "overview-card",
+        "overview-card-header",
+        "overview-card-content",
+        "overview-card-title",
+        "overview-card-description",
+        "ukdayone",
+        "ukdayone-grid",
+        "hero-title",
+        "uk-title",
+        "hero-title-left-sq",
+        "hero-title-left-top-sq",
+        "hero-title-square",
+        "hero-title-left-bottom-sq",
+        "hero-title-right-sq",
+        "hero-title-right-top-sq",
+        "hero-title-right-bottom-sq",
+        "ukdayone-description",
+        "ukdayone-content-logo",
+        "vline",
+        "line1",
+        "line2",
+        "line3",
+        "line4",
+        "line5",
+        "hline",
+        "hline1",
+        "hline2",
+        "hline3",
+        "hline4",
+        "hline5",
+        "d-shape-img",
+        "mobile-shape",
+        "contact-section",
+        "item-newsletter",
+        "mobile",
+        "contact-heading",
+        "custom-substack-widget",
+        "csw-theme-custom",
+        "contact-grid",
+        "desktop",
+        "contact-bc",
+        "item-contact",
+        "contact-text",
+        "contact-email",
+        "contact-grid-mobile-container",
+        "contact-bc-mobile",
+        "contact-grid-mobile",
+        "footer-left",
+        "footer-right",
+        "foooter-row",
+        "social-link",
+        "sr-only",
+        "bsky-url",
+        "dd-link"
+      ],
+      "cssVariables": {
+        "--cc-btn-primary-hover-border-color": "#226b4b",
+        "--cc-cookie-category-expanded-block-bg": "#FCF7E3",
+        "--cc-toggle-readonly-knob-icon-color": "#8EB2B2",
+        "--cc-webkit-scrollbar-bg": "#F3EED8",
+        "--cc-section-category-border": "#F3EED8",
+        "--cc-toggle-enabled-icon-color": "#fffbea",
+        "--cc-bg": "#fffbea",
+        "--cc-btn-secondary-hover-bg": "#69D282",
+        "--cc-btn-secondary-color": "#FCF7E3",
+        "--columnQuantity": "54",
+        "--cc-btn-primary-hover-color": "#bbfcc7",
+        "--cc-btn-primary-hover-bg": "#226b4b",
+        "--cc-footer-color": "#4e6464",
+        "--cc-cookie-category-block-border": "#F3EED8",
+        "--cc-toggle-readonly-bg": "#8EB2B2",
+        "--cc-overlay-bg": "rgba(0,0,0,0.65)",
+        "--cc-toggle-disabled-icon-color": "#fffbea",
+        "--cc-webkit-scrollbar-hover-bg": "#226b4b",
+        "--cc-modal-transition-duration": "0.25s",
+        "--cc-btn-secondary-hover-border-color": "#226B4B",
+        "--cc-btn-secondary-bg": "#4E6464",
+        "--cc-modal-margin": "1rem",
+        "--cc-toggle-on-bg": "#0a4938",
+        "--cc-separator-border-color": "#F3EED8",
+        "--cc-btn-border-radius": "0",
+        "--cc-btn-primary-border-color": "transparent",
+        "--cc-toggle-off-knob-bg": "#fff",
+        "--cc-cookie-category-expanded-block-hover-bg": "#F3EED8",
+        "--mobileColumnQuantity": "24",
+        "--cc-cookie-category-block-hover-bg": "#FCF7E3",
+        "--font-merriweather": "\"Merriweather\",\"Merriweather Fallback\"",
+        "--cc-pm-toggle-border-radius": "0",
+        "--cc-footer-bg": "#4E6464",
+        "--font-inter": "\"Inter\",\"Inter Fallback\"",
+        "--cc-z-index": "2147483647",
+        "--cc-modal-border-radius": "0",
+        "--cc-cookie-category-block-bg": "#F3EED8",
+        "--cc-cookie-category-block-hover-border": "#F3EED8",
+        "--font-mono": "\"Roboto Mono\",monospace",
+        "--cc-secondary-color": "#4e6464",
+        "--cc-btn-primary-color": "#f9f1d8",
+        "--cc-toggle-readonly-knob-bg": "#fff",
+        "--cc-footer-border-color": "#F3EED8",
+        "--cc-btn-primary-bg": "#0a4938",
+        "--cc-btn-secondary-hover-color": "#226B4B",
+        "--cc-primary-color": "#293130",
+        "--cc-link-color": "#fffbea",
+        "--cc-toggle-off-bg": "#667481",
+        "--cc-btn-secondary-border-color": "transparent",
+        "--cc-font-family": "Inter,Arial,\"Helvetica Neue\",Helvetica,sans-serif",
+        "--cc-toggle-on-knob-bg": "#fff"
+      },
+      "images": [
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fturbine-small.1add08e0.webp&w=1920&q=60",
+          "alt": "Hero card image",
+          "width": 261,
+          "height": 213
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fturbine.72b98600.webp&w=1920&q=60",
+          "alt": "Hero background image",
+          "width": 816,
+          "height": 792
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FUK%2520Street%2520Mansion%2520Image%2520(1).webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 391,
+          "height": 391
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FUK%2520Street%2520Mansion%2520Image%2520(1).webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fimage.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fimage.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__24f8783a-4876-48ae-b49c-8556e8a28196_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__24f8783a-4876-48ae-b49c-8556e8a28196_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__0da41640-df5e-41c8-bd17-014a1d1e2a66_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__0da41640-df5e-41c8-bd17-014a1d1e2a66_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_passport_check_at_airport_line_drawing_black__dff75376-0683-4f58-9889-5dc149e49139_2-1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_passport_check_at_airport_line_drawing_black__dff75376-0683-4f58-9889-5dc149e49139_2-1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        }
+      ],
+      "svgs": [
+        {
+          "outerHTML": "<svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 ",
+          "width": null,
+          "height": null
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"10\" height=\"41\" viewBox=\"0 0 10 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_10166_3682\" fill=\"white\"><path d=\"M0 0.888672H10V20.8887H0V0.888672Z\"></path></mask><path d=\"M0 0.888672V-1.11133H-2V0.888672H0ZM0 2.88867H10V-1.11133H0V2.88867ZM2 20.8887V0.888672H-2V20.8887H2Z\" fill=\"#EBE2CC\" mask=\"url(#path-1-inside-1_10166_3682)\"></path><mask id=\"path-3-insi",
+          "width": "10",
+          "height": "41"
+        },
+        {
+          "outerHTML": "<svg width=\"10\" height=\"41\" viewBox=\"0 0 10 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_10166_3686\" fill=\"white\"><path d=\"M10 0.888672H0V20.8887H10V0.888672Z\"></path></mask><path d=\"M10 0.888672V-1.11133H12V0.888672H10ZM10 2.88867H0V-1.11133H10V2.88867ZM8 20.8887V0.888672H12V20.8887H8Z\" fill=\"#EBE2CC\" mask=\"url(#path-1-inside-1_10166_3686)\"></path><mask id=\"path-3-",
+          "width": "10",
+          "height": "41"
+        },
+        {
+          "outerHTML": "<svg width=\"20\" height=\"51\" viewBox=\"0 0 20 51\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_14006_511\" fill=\"white\"><path d=\"M0 0.5H20V20.5H0V0.5Z\"></path></mask><path d=\"M0 0.5V-1.5H-2V0.5H0ZM0 2.5H20V-1.5H0V2.5ZM2 20.5V0.5H-2V20.5H2Z\" fill=\"#F3EED8\" mask=\"url(#path-1-inside-1_14006_511)\"></path><mask id=\"path-3-inside-2_14006_511\" fill=\"white\"><path d=\"M0 30.5H20V50.",
+          "width": "20",
+          "height": "51"
+        },
+        {
+          "outerHTML": "<svg width=\"20\" height=\"51\" viewBox=\"0 0 20 51\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_14006_516\" fill=\"white\"><path d=\"M20 0.5H0V20.5H20V0.5Z\"></path></mask><path d=\"M20 0.5V-1.5H22V0.5H20ZM20 2.5H0V-1.5H20V2.5ZM18 20.5V0.5H22V20.5H18Z\" fill=\"#F3EED8\" mask=\"url(#path-1-inside-1_14006_516)\"></path><mask id=\"path-3-inside-2_14006_516\" fill=\"white\"><path d=\"M20 30.5",
+          "width": "20",
+          "height": "51"
+        },
+        {
+          "outerHTML": "<svg width=\"2\" height=\"15\" viewBox=\"0 0 2 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M1.96 14.792H0.76V0.039999H1.96V14.792Z\" fill=\"#6A9393\"></path></svg>",
+          "width": "2",
+          "height": "15"
+        },
+        {
+          "outerHTML": "<svg width=\"2\" height=\"15\" viewBox=\"0 0 2 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M1.96 14.792H0.76V0.039999H1.96V14.792Z\" fill=\"#6A9393\"></path></svg>",
+          "width": "2",
+          "height": "15"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "tag": "div",
+        "classes": "home-page",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "Shaping an era of British progressSpotlight ResearchSpotlight ResearchbriefingThe next big lever: st",
+        "children": [
+          {
+            "tag": "section",
+            "classes": "hero",
+            "id": "",
+            "bg": "rgb(10, 73, 56)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Shaping an era of British progress",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "hero-gradient",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "hero-grid-layer",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Shaping an era of British progress",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "hero-half-bc",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px 0px 0px 720px",
+                "textPreview": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "research",
+            "id": "",
+            "bg": "rgb(255, 251, 234)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "40px 53.3333px 0px",
+            "margin": "0px",
+            "textPreview": "Spotlight ResearchSpotlight ResearchbriefingThe next big lever: street votesApril 17, 2026James Howa",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "research-header",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Spotlight ResearchSpotlight Research",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "grid-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "45px 0px 0px",
+                "margin": "0px",
+                "textPreview": "briefingThe next big lever: street votesApril 17, 2026James HowatKane EmersonDavid LawrenceStreet vo",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "research-grid-bc home-extra-bc",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "about-overview",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "38.3333px 53.3333px 26.6667px",
+            "margin": "0px",
+            "textPreview": "Who We AreWe are a non-partisan think tank accelerating and shaping an era of British growth and pro",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "overview-grid",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Who We AreWe are a non-partisan think tank accelerating and shaping an era of British growth and pro",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "ukdayone",
+            "id": "",
+            "bg": "rgb(8, 61, 119)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "UK Day OneUK Day OneThe Centre for British Progress grew out of UK Day One, an election-year project",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "ukdayone-grid",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 53.3333px",
+                "margin": "0px",
+                "textPreview": "UK Day OneUK Day OneThe Centre for British Progress grew out of UK Day One, an election-year project",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "contact-section",
+            "id": "",
+            "bg": "rgb(10, 73, 56)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Research Updates Stay up to date with our research SubmitContact Us For more information about our i",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "item-newsletter mobile  ",
+                "id": "",
+                "bg": "rgb(255, 251, 234)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Research Updates Stay up to date with our research Submit",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid desktop",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid-mobile-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 16px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "item-contact mobile",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fonts": {
+      "fontRelated": [
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/2f24207729e50a12.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/14248335f9d42b47.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/f225523e5003b8ad.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/28e9ac19ef5c37d1.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/a6154b4307881448.css"
+        }
+      ],
+      "fontFaces": []
+    }
+  },
+  {
+    "url": "https://britishprogress.org/about",
+    "label": "about",
+    "title": "Centre for British Progress - About",
+    "design": {
+      "documentRoot": {
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "lineHeight": "32px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "letterSpacing": "normal"
+      },
+      "sampleElements": {},
+      "headings": {
+        "h1": [
+          {
+            "text": "About",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "24.408px",
+            "fontWeight": "300",
+            "lineHeight": "24.408px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h2": [
+          {
+            "text": "Centre for British Progress",
+            "classes": "",
+            "fontFamily": "\"Inter Tight\", sans-serif",
+            "fontSize": "25.6288px",
+            "fontWeight": "550",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 49)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Overview",
+            "classes": "overview-card-header",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "25.9708px",
+            "fontWeight": "300",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 49)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "People",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "300",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "People",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "300",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Frequently Asked Questions",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "300",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h3": [
+          {
+            "text": "The Centre for British Progress is a non-partisan think tank researching and producing concrete ideas for an era of Brit",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "32.76px",
+            "fontWeight": "300",
+            "lineHeight": "44.226px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 49)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Stay up to date with our research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "35.3142px",
+            "fontWeight": "300",
+            "lineHeight": "38.8456px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Stay up to date with our research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "35.3142px",
+            "fontWeight": "300",
+            "lineHeight": "38.8456px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h4": [],
+        "h5": [],
+        "h6": []
+      },
+      "links": [
+        {
+          "href": "/",
+          "text": "Centre for British Progress",
+          "classes": "logo",
+          "fontFamily": "\"Inter Tight\", sans-serif",
+          "fontSize": "25.6288px",
+          "fontWeight": "550",
+          "color": "rgb(41, 49, 49)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/about",
+          "text": "About",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/opportunities",
+          "text": "Opportunities",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/contact",
+          "text": "Contact",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "#",
+          "text": "Search",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "buttons": [
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "burger-menu ",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(239, 239, 239)",
+          "padding": "1px 6px",
+          "border": "2px outset rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "none"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        }
+      ],
+      "nav": {
+        "tag": "header",
+        "classes": "",
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(255, 251, 234)",
+        "padding": "26.5px 45px",
+        "height": "80px",
+        "position": "sticky",
+        "display": "flex",
+        "innerHTML": "<a class=\"logo\" href=\"/\"><span class=\"logo-svg __className_84aefc\"><svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 178.639L86.3961 120.713ZM183.277 23.7559L130.672 76.4024L122.954 69.4697L171.414 20.9881L183.277 23.7559Z\" fill=\"#283131\"></path></svg></span><h2>Centre for British Progress</h2></a><nav class=\"desktop-nav \"><ul><li class=\"\"><a href=\"/research\">Research</a></li><li class=\"\"><a href=\"/uk-day-one\">UK Day One</a></li><li class=\"\"><a href=\"/about\">About</a></li><li class=\"\"><a href=\"/opportunities\">Opportunities</a></li><li class=\"\"><a href=\"/contact\">Contact</a></li><li id=\"search-container\" class=\"\" style=\"width: auto;\"><a href=\"#\" id=\"search-link\" class=\"\">Search</a><div id=\"search-input-container\"><button id=\"close-search-button\" aria-label=\"Close search\"><svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg></button><input placeholder=\"Search\" class=\"header-input\" type=\"text\" style=\"\"><button id=\"search-button\" aria-label=\"Search\"><svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg></button></div></li></ul></nav><button class=\"burger-menu \" aria-label=\"Open navigation menu\" aria-expanded=\"false\"><div></div><div></div><div></div></button><nav class=\"mobile-nav \"><ul><li class=\"\"><a href=\""
+      },
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(255, 251, 234)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(41, 49, 49)",
+        "rgb(41, 49, 49)",
+        "rgb(10, 73, 56)",
+        "rgb(47, 79, 79)",
+        "rgb(47, 79, 79) rgb(47, 79, 79) rgb(10, 73, 56)",
+        "rgb(239, 239, 239)",
+        "rgb(252, 247, 227)",
+        "rgb(134, 167, 144)",
+        "rgba(0, 0, 0, 0)",
+        "rgb(61, 110, 82)",
+        "rgb(243, 238, 216)",
+        "rgb(235, 226, 204)",
+        "rgb(41, 49, 49) rgb(41, 49, 49) rgb(243, 238, 216)",
+        "rgb(106, 147, 147)",
+        "rgb(255, 253, 246)",
+        "rgb(8, 61, 119)",
+        "rgb(243, 238, 216) rgb(243, 238, 216) rgb(8, 61, 119)",
+        "rgb(243, 238, 216) rgb(243, 238, 216) rgb(10, 73, 56)",
+        "rgb(243, 238, 216) rgb(243, 238, 216) rgb(41, 49, 49)",
+        "rgb(142, 178, 178)",
+        "rgb(106, 147, 147) rgb(106, 147, 147) rgb(142, 178, 178)",
+        "rgb(243, 238, 216) rgb(243, 238, 216) rgb(243, 238, 216) rgb(255, 255, 255)",
+        "rgb(255, 255, 255) rgb(243, 238, 216) rgb(243, 238, 216)",
+        "rgb(255, 255, 255) rgb(243, 238, 216) rgb(243, 238, 216) rgb(255, 255, 255)",
+        "rgb(78, 100, 100)",
+        "rgb(142, 178, 178) rgb(142, 178, 178) rgb(78, 100, 100)",
+        "rgb(255, 255, 255) rgb(156, 196, 250) rgb(255, 255, 255) rgb(142, 178, 178)",
+        "rgb(255, 251, 234) rgb(142, 178, 178) rgb(255, 251, 234) rgb(255, 251, 234)",
+        "rgb(58, 141, 93) rgb(255, 255, 255) rgb(255, 255, 255)",
+        "rgb(41, 49, 49) rgb(41, 49, 49) rgb(10, 73, 56)",
+        "rgb(58, 141, 93) rgb(255, 255, 255)",
+        "rgb(58, 141, 93)",
+        "rgb(249, 241, 216)",
+        "rgb(129, 244, 149)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(255, 255, 255) rgb(58, 141, 93)"
+      ],
+      "fontFamilies": [
+        "\"Times New Roman\"",
+        "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "\"Inter Tight\", sans-serif",
+        "\"Inter Tight\", \"Inter Tight Fallback\"",
+        "Arial"
+      ],
+      "fontSizes": [
+        "35.3142px",
+        "34.6288px",
+        "32.76px",
+        "25.9708px",
+        "25.6288px",
+        "24.75px",
+        "24.408px",
+        "24px",
+        "23.7208px",
+        "19.5642px",
+        "18px",
+        "17.3142px",
+        "16.506px",
+        "16px",
+        "15.0642px",
+        "14.8925px",
+        "14.7208px",
+        "13.3333px",
+        "12.8142px",
+        "12px"
+      ],
+      "fontWeights": [
+        "400",
+        "550",
+        "300",
+        "200",
+        "600",
+        "700"
+      ],
+      "allClasses": [
+        "__variable_f367f3",
+        "__variable_c59aa5",
+        "logo",
+        "logo-svg",
+        "__className_84aefc",
+        "desktop-nav",
+        "header-input",
+        "burger-menu",
+        "mobile-nav",
+        "about-page",
+        "page-header",
+        "page-header-grid-layer",
+        "grid-overlay",
+        "grid-cell",
+        "page-header-mobile-column",
+        "about-background-image",
+        "desktop",
+        "mobile",
+        "hero-title",
+        "hero-title-left-sq",
+        "hero-title-left-top-sq",
+        "hero-title-square",
+        "hero-title-left-bottom-sq",
+        "hero-title-right-sq",
+        "hero-title-right-top-sq",
+        "hero-title-right-bottom-sq",
+        "about-overview",
+        "overview-grid",
+        "basic-cross",
+        "research-grid-overlay",
+        "overview-card",
+        "overview-card-header",
+        "overview-card-content",
+        "overview-card-title",
+        "overview-card-description",
+        "list-bullet",
+        "about-people",
+        "section-header-row",
+        "sub-title-container",
+        "undefined",
+        "hide-desktop",
+        "section-title",
+        "sub-title",
+        "hide-mobile",
+        "tabs-container",
+        "tabs-panel",
+        "tabs-team",
+        "tab-button",
+        "tab-team",
+        "active",
+        "tab-fellows",
+        "tab-advisers",
+        "tab-board",
+        "tab-content",
+        "tab-content-team",
+        "team-member-card",
+        "team-person-card",
+        "people-team",
+        "team-member-meta",
+        "team-member-name",
+        "team-member-divider",
+        "team-member-role",
+        "mobile-top-card",
+        "team-image-container",
+        "team-member-info",
+        "team-member-image-links",
+        "team-member-links",
+        "team",
+        "team-member-email",
+        "team-member-link",
+        "team-member-description",
+        "author",
+        "about-faq",
+        "faq-container",
+        "faq-item",
+        "faq-header",
+        "faq-index",
+        "faq-title",
+        "faq-arrow",
+        "faq-body",
+        "faq-body-grid",
+        "faq-body-background-gradient",
+        "faq-body-background-grid",
+        "faq-body-description",
+        "contact-section",
+        "item-newsletter",
+        "contact-heading",
+        "custom-substack-widget",
+        "csw-theme-custom",
+        "contact-grid",
+        "contact-bc",
+        "item-contact",
+        "contact-text",
+        "contact-email",
+        "contact-grid-mobile-container",
+        "contact-bc-mobile",
+        "contact-grid-mobile",
+        "footer-left",
+        "footer-right",
+        "foooter-row",
+        "social-link",
+        "sr-only",
+        "bsky-url",
+        "dd-link"
+      ],
+      "cssVariables": {
+        "--cc-cookie-category-expanded-block-bg": "#FCF7E3",
+        "--cc-btn-primary-hover-border-color": "#226b4b",
+        "--cc-toggle-readonly-knob-icon-color": "#8EB2B2",
+        "--cc-btn-secondary-color": "#FCF7E3",
+        "--cc-webkit-scrollbar-bg": "#F3EED8",
+        "--cc-toggle-enabled-icon-color": "#fffbea",
+        "--cc-section-category-border": "#F3EED8",
+        "--columnQuantity": "54",
+        "--cc-btn-secondary-hover-bg": "#69D282",
+        "--cc-btn-primary-hover-color": "#bbfcc7",
+        "--cc-btn-primary-hover-bg": "#226b4b",
+        "--cc-footer-color": "#4e6464",
+        "--cc-toggle-readonly-bg": "#8EB2B2",
+        "--cc-cookie-category-block-border": "#F3EED8",
+        "--cc-overlay-bg": "rgba(0,0,0,0.65)",
+        "--cc-bg": "#fffbea",
+        "--cc-toggle-disabled-icon-color": "#fffbea",
+        "--cc-webkit-scrollbar-hover-bg": "#226b4b",
+        "--cc-modal-transition-duration": "0.25s",
+        "--cc-btn-secondary-hover-border-color": "#226B4B",
+        "--cc-btn-secondary-bg": "#4E6464",
+        "--cc-modal-margin": "1rem",
+        "--cc-toggle-on-bg": "#0a4938",
+        "--cc-separator-border-color": "#F3EED8",
+        "--cc-btn-border-radius": "0",
+        "--cc-btn-primary-border-color": "transparent",
+        "--cc-toggle-off-knob-bg": "#fff",
+        "--mobileColumnQuantity": "24",
+        "--cc-cookie-category-expanded-block-hover-bg": "#F3EED8",
+        "--cc-cookie-category-block-hover-bg": "#FCF7E3",
+        "--font-merriweather": "\"Merriweather\",\"Merriweather Fallback\"",
+        "--cc-pm-toggle-border-radius": "0",
+        "--cc-footer-bg": "#4E6464",
+        "--font-inter": "\"Inter\",\"Inter Fallback\"",
+        "--cc-z-index": "2147483647",
+        "--cc-modal-border-radius": "0",
+        "--cc-cookie-category-block-bg": "#F3EED8",
+        "--cc-cookie-category-block-hover-border": "#F3EED8",
+        "--font-mono": "\"Roboto Mono\",monospace",
+        "--cc-secondary-color": "#4e6464",
+        "--cc-btn-primary-color": "#f9f1d8",
+        "--cc-toggle-readonly-knob-bg": "#fff",
+        "--cc-footer-border-color": "#F3EED8",
+        "--cc-btn-primary-bg": "#0a4938",
+        "--cc-btn-secondary-hover-color": "#226B4B",
+        "--cc-primary-color": "#293130",
+        "--cc-link-color": "#fffbea",
+        "--cc-toggle-off-bg": "#667481",
+        "--cc-btn-secondary-border-color": "transparent",
+        "--cc-font-family": "Inter,Arial,\"Helvetica Neue\",Helvetica,sans-serif",
+        "--cc-toggle-on-knob-bg": "#fff"
+      },
+      "images": [
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-about-bc-new.ba8b5535.png&w=1920&q=75",
+          "alt": "image",
+          "width": 1120,
+          "height": 373
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-about-mobile.f776e881.webp&w=1920&q=75",
+          "alt": "image",
+          "width": 1000,
+          "height": 700
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9225.jpg&w=828&q=75",
+          "alt": "David Lawrence",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9225.jpg&w=828&q=75",
+          "alt": "David Lawrence",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fjulia-willemyns-1.webp&w=828&q=75",
+          "alt": "Julia Willemyns",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fjulia-willemyns-1.webp&w=828&q=75",
+          "alt": "Julia Willemyns",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fmaxx-turing-2025.png&w=828&q=75",
+          "alt": "Maxx Turing",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fmaxx-turing-2025.png&w=828&q=75",
+          "alt": "Maxx Turing",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9117.jpg&w=828&q=75",
+          "alt": "Dr Pedro Serôdio",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9117.jpg&w=828&q=75",
+          "alt": "Dr Pedro Serôdio",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FUKDayOne_Mar25_1_Landscape.jpg&w=828&q=75",
+          "alt": "Freddie Poser",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FUKDayOne_Mar25_1_Landscape.jpg&w=828&q=75",
+          "alt": "Freddie Poser",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F1759309318363.webp&w=828&q=75",
+          "alt": "Ed Hezlet",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F1759309318363.webp&w=828&q=75",
+          "alt": "Ed Hezlet",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Falys.webp&w=828&q=75",
+          "alt": "Alys Key",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Falys.webp&w=828&q=75",
+          "alt": "Alys Key",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9176%2520(1).jpg&w=828&q=75",
+          "alt": "Kane Emerson",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9176%2520(1).jpg&w=828&q=75",
+          "alt": "Kane Emerson",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9284.jpg&w=828&q=75",
+          "alt": "Tom Blake",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FPTAIT_20250305_9284.jpg&w=828&q=75",
+          "alt": "Tom Blake",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FEzra%2520Cohen%2520Headshot.webp&w=828&q=75",
+          "alt": "Ezra Cohen",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FEzra%2520Cohen%2520Headshot.webp&w=828&q=75",
+          "alt": "Ezra Cohen",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F1730069043956.jpg&w=828&q=75",
+          "alt": "Matthew Stubbs",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F1730069043956.jpg&w=828&q=75",
+          "alt": "Matthew Stubbs",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FEsther%2520C%2520-%2520headshot%2520(3).webp&w=828&q=75",
+          "alt": "Esther Cain",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FEsther%2520C%2520-%2520headshot%2520(3).webp&w=828&q=75",
+          "alt": "Esther Cain",
+          "width": 180,
+          "height": 180
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F1764611598563%2520(1).webp&w=828&q=75",
+          "alt": "Matthew Grant",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2F1764611598563%2520(1).webp&w=828&q=75",
+          "alt": "Matthew Grant",
+          "width": 180,
+          "height": 180
+        }
+      ],
+      "svgs": [
+        {
+          "outerHTML": "<svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 ",
+          "width": null,
+          "height": null
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"10\" height=\"41\" viewBox=\"0 0 10 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_10166_3682\" fill=\"white\"><path d=\"M0 0.888672H10V20.8887H0V0.888672Z\"></path></mask><path d=\"M0 0.888672V-1.11133H-2V0.888672H0ZM0 2.88867H10V-1.11133H0V2.88867ZM2 20.8887V0.888672H-2V20.8887H2Z\" fill=\"#EBE2CC\" mask=\"url(#path-1-inside-1_10166_3682)\"></path><mask id=\"path-3-insi",
+          "width": "10",
+          "height": "41"
+        },
+        {
+          "outerHTML": "<svg width=\"10\" height=\"41\" viewBox=\"0 0 10 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_10166_3686\" fill=\"white\"><path d=\"M10 0.888672H0V20.8887H10V0.888672Z\"></path></mask><path d=\"M10 0.888672V-1.11133H12V0.888672H10ZM10 2.88867H0V-1.11133H10V2.88867ZM8 20.8887V0.888672H12V20.8887H8Z\" fill=\"#EBE2CC\" mask=\"url(#path-1-inside-1_10166_3686)\"></path><mask id=\"path-3-",
+          "width": "10",
+          "height": "41"
+        },
+        {
+          "outerHTML": "<svg width=\"20\" height=\"51\" viewBox=\"0 0 20 51\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_14006_511\" fill=\"white\"><path d=\"M0 0.5H20V20.5H0V0.5Z\"></path></mask><path d=\"M0 0.5V-1.5H-2V0.5H0ZM0 2.5H20V-1.5H0V2.5ZM2 20.5V0.5H-2V20.5H2Z\" fill=\"#F3EED8\" mask=\"url(#path-1-inside-1_14006_511)\"></path><mask id=\"path-3-inside-2_14006_511\" fill=\"white\"><path d=\"M0 30.5H20V50.",
+          "width": "20",
+          "height": "51"
+        },
+        {
+          "outerHTML": "<svg width=\"20\" height=\"51\" viewBox=\"0 0 20 51\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_14006_516\" fill=\"white\"><path d=\"M20 0.5H0V20.5H20V0.5Z\"></path></mask><path d=\"M20 0.5V-1.5H22V0.5H20ZM20 2.5H0V-1.5H20V2.5ZM18 20.5V0.5H22V20.5H18Z\" fill=\"#F3EED8\" mask=\"url(#path-1-inside-1_14006_516)\"></path><mask id=\"path-3-inside-2_14006_516\" fill=\"white\"><path d=\"M20 30.5",
+          "width": "20",
+          "height": "51"
+        },
+        {
+          "outerHTML": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13.9454 0.38916C14.388 0.38916 14.8125 0.564983 15.1255 0.877951C15.4384 1.19092 15.6143 1.61539 15.6143 2.058V13.7399C15.6143 14.1825 15.4384 14.6069 15.1255 14.9199C14.8125 15.2329 14.388 15.4087 13.9454 15.4087H2.26356C1.82096 15.4087 1.39649 15.2329 1.08352 14.9199C0.77055 14.6069 0.594727 ",
+          "width": "16",
+          "height": "16"
+        },
+        {
+          "outerHTML": "<svg width=\"17\" height=\"16\" viewBox=\"0 0 17 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M13.0692 0.38916H15.6138L10.0546 6.74301L16.5946 15.3892H11.4738L7.46308 10.1453L2.87385 15.3892H0.327692L6.27385 8.59301L0 0.38916H5.25077L8.87615 5.18224L13.0692 0.38916ZM12.1762 13.8661H13.5862L4.48461 1.83224H2.97154L12.1762 13.8661Z\" fill=\"#8EB2B2\"></path></svg>",
+          "width": "17",
+          "height": "16"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "tag": "div",
+        "classes": "about-page",
+        "id": "",
+        "bg": "rgb(255, 251, 234)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "AboutOverviewThe Centre for British Progress is a non-partisan think tank researching and producing ",
+        "children": [
+          {
+            "tag": "section",
+            "classes": "page-header ",
+            "id": "",
+            "bg": "rgb(252, 247, 227)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "About",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "page-header-grid-layer",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "About",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "about-overview",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "38.3333px 53.3333px 26.6667px",
+            "margin": "0px",
+            "textPreview": "OverviewThe Centre for British Progress is a non-partisan think tank researching and producing concr",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "overview-grid",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "OverviewThe Centre for British Progress is a non-partisan think tank researching and producing concr",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "about-people",
+            "id": "tabs-container",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 53.3333px",
+            "margin": "0px",
+            "textPreview": "PeoplePeopleTeamFellowsAdvisersBoardDavid LawrenceCo-founderDavid LawrenceCo-founderContactDavid is ",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "section-header-row",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "PeoplePeople",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "tabs-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px 26px 25px",
+                "textPreview": "TeamFellowsAdvisersBoardDavid LawrenceCo-founderDavid LawrenceCo-founderContactDavid is the co-found",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "about-faq",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "50px 53.3333px",
+            "margin": "0px",
+            "textPreview": "Frequently Asked QuestionsFrequently Asked Questions1.Do you have a political affiliation?Do you hav",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "sub-title-container undefined hide-desktop",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Frequently Asked Questions",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "section-title  hide-mobile",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Frequently Asked Questions",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "faq-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 0px 25px",
+                "margin": "0px",
+                "textPreview": "1.Do you have a political affiliation?Do you have a political affiliation?We are a non-partisan thin",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "contact-section",
+            "id": "",
+            "bg": "rgb(10, 73, 56)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Research Updates Stay up to date with our research SubmitContact Us For more information about our i",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "item-newsletter mobile  ",
+                "id": "",
+                "bg": "rgb(255, 251, 234)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Research Updates Stay up to date with our research Submit",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid desktop",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid-mobile-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 16px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "item-contact mobile",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fonts": {
+      "fontRelated": [
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/2f24207729e50a12.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/14248335f9d42b47.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/f225523e5003b8ad.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/28e9ac19ef5c37d1.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/fa5581ef326d8297.css"
+        }
+      ],
+      "fontFaces": []
+    }
+  },
+  {
+    "url": "https://britishprogress.org/research",
+    "label": "research",
+    "title": "Centre for British Progress",
+    "design": {
+      "documentRoot": {
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "lineHeight": "32px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "letterSpacing": "normal"
+      },
+      "sampleElements": {},
+      "headings": {
+        "h1": [
+          {
+            "text": "Research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "25.9708px",
+            "fontWeight": "300",
+            "lineHeight": "25.9708px",
+            "letterSpacing": "normal",
+            "color": "rgb(255, 253, 246)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h2": [
+          {
+            "text": "Centre for British Progress",
+            "classes": "",
+            "fontFamily": "\"Inter Tight\", sans-serif",
+            "fontSize": "25.6288px",
+            "fontWeight": "550",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 49)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Spotlight Research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "300",
+            "lineHeight": "28.8px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Spotlight Research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "24px",
+            "fontWeight": "300",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h3": [
+          {
+            "text": "Content Type",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "17.3142px",
+            "fontWeight": "600",
+            "lineHeight": "18.1799px",
+            "letterSpacing": "normal",
+            "color": "rgb(106, 147, 147)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Policy Area",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "17.3142px",
+            "fontWeight": "600",
+            "lineHeight": "18.1799px",
+            "letterSpacing": "normal",
+            "color": "rgb(106, 147, 147)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Author",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "17.3142px",
+            "fontWeight": "600",
+            "lineHeight": "18.1799px",
+            "letterSpacing": "normal",
+            "color": "rgb(106, 147, 147)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "The next big lever: street votes",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "19.2208px",
+            "fontWeight": "300",
+            "lineHeight": "23.0649px",
+            "letterSpacing": "normal",
+            "color": "rgb(78, 100, 100)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Speeding Up Grid Connections to Lower Bills and Deliver Growth",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "19.2208px",
+            "fontWeight": "300",
+            "lineHeight": "23.0649px",
+            "letterSpacing": "normal",
+            "color": "rgb(78, 100, 100)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h4": [],
+        "h5": [],
+        "h6": []
+      },
+      "links": [
+        {
+          "href": "/",
+          "text": "Centre for British Progress",
+          "classes": "logo",
+          "fontFamily": "\"Inter Tight\", sans-serif",
+          "fontSize": "25.6288px",
+          "fontWeight": "550",
+          "color": "rgb(41, 49, 49)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/about",
+          "text": "About",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/opportunities",
+          "text": "Opportunities",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/contact",
+          "text": "Contact",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "#",
+          "text": "Search",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "buttons": [
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "burger-menu ",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(239, 239, 239)",
+          "padding": "1px 6px",
+          "border": "2px outset rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "none"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        }
+      ],
+      "nav": {
+        "tag": "header",
+        "classes": "",
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(255, 251, 234)",
+        "padding": "26.5px 45px",
+        "height": "80px",
+        "position": "sticky",
+        "display": "flex",
+        "innerHTML": "<a class=\"logo\" href=\"/\"><span class=\"logo-svg __className_84aefc\"><svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 178.639L86.3961 120.713ZM183.277 23.7559L130.672 76.4024L122.954 69.4697L171.414 20.9881L183.277 23.7559Z\" fill=\"#283131\"></path></svg></span><h2>Centre for British Progress</h2></a><nav class=\"desktop-nav \"><ul><li class=\"\"><a href=\"/research\">Research</a></li><li class=\"\"><a href=\"/uk-day-one\">UK Day One</a></li><li class=\"\"><a href=\"/about\">About</a></li><li class=\"\"><a href=\"/opportunities\">Opportunities</a></li><li class=\"\"><a href=\"/contact\">Contact</a></li><li id=\"search-container\" class=\"\" style=\"width:auto\"><a href=\"#\" id=\"search-link\" class=\"\">Search</a><div id=\"search-input-container\"><button id=\"close-search-button\" aria-label=\"Close search\"><svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg></button><input type=\"text\" placeholder=\"Search\" class=\"header-input\" style=\"\"><button id=\"search-button\" aria-label=\"Search\"><svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg></button></div></li></ul></nav><button class=\"burger-menu \" aria-label=\"Open navigation menu\" aria-expanded=\"false\"><div></div><div></div><div></div></button><nav class=\"mobile-nav \"><ul><li class=\"\"><a href=\"/r"
+      },
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(255, 251, 234)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(41, 49, 49)",
+        "rgb(41, 49, 49)",
+        "rgb(10, 73, 56)",
+        "rgb(47, 79, 79)",
+        "rgb(47, 79, 79) rgb(47, 79, 79) rgb(10, 73, 56)",
+        "rgb(239, 239, 239)",
+        "rgb(58, 141, 93)",
+        "rgba(0, 0, 0, 0)",
+        "rgb(255, 253, 246)",
+        "rgb(249, 241, 216)",
+        "rgb(78, 100, 100)",
+        "rgb(252, 247, 227)",
+        "rgb(142, 178, 178)",
+        "rgb(106, 147, 147)",
+        "rgb(255, 255, 255) rgb(142, 178, 178) rgb(142, 178, 178)",
+        "rgb(243, 238, 216)",
+        "rgb(255, 251, 235)",
+        "rgb(58, 141, 93) rgb(255, 255, 255) rgb(255, 255, 255)",
+        "rgb(41, 49, 49) rgb(41, 49, 49) rgb(10, 73, 56)",
+        "rgb(58, 141, 93) rgb(255, 255, 255)",
+        "rgb(129, 244, 149)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(255, 255, 255) rgb(58, 141, 93)"
+      ],
+      "fontFamilies": [
+        "\"Times New Roman\"",
+        "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "\"Inter Tight\", sans-serif",
+        "\"Inter Tight\", \"Inter Tight Fallback\"",
+        "Arial"
+      ],
+      "fontSizes": [
+        "35.3142px",
+        "25.9708px",
+        "25.6288px",
+        "24px",
+        "23.7208px",
+        "19.2208px",
+        "18px",
+        "17.3142px",
+        "16px",
+        "15.2939px",
+        "15.0642px",
+        "14.8925px",
+        "14.7208px",
+        "14px",
+        "13.3333px",
+        "12.8142px",
+        "12.3098px",
+        "12px"
+      ],
+      "fontWeights": [
+        "400",
+        "550",
+        "300",
+        "600",
+        "200",
+        "700"
+      ],
+      "allClasses": [
+        "__variable_f367f3",
+        "__variable_c59aa5",
+        "logo",
+        "logo-svg",
+        "__className_84aefc",
+        "desktop-nav",
+        "header-input",
+        "burger-menu",
+        "mobile-nav",
+        "articles-page",
+        "page-header",
+        "page-header-grid-layer",
+        "grid-overlay",
+        "grid-cell",
+        "page-header-mobile-column",
+        "about-background-image",
+        "desktop",
+        "mobile",
+        "hero-title",
+        "hero-title-left-sq",
+        "hero-title-left-top-sq",
+        "hero-title-square",
+        "hero-title-left-bottom-sq",
+        "hero-title-right-sq",
+        "hero-title-right-top-sq",
+        "hero-title-right-bottom-sq",
+        "sub-title-container",
+        "hide-desktop",
+        "section-title",
+        "sub-title",
+        "hide-mobile",
+        "research-filters",
+        "research-filters-container",
+        "main-button",
+        "filter-button",
+        "selected-filters",
+        "sort-container",
+        "sort-label",
+        "sort-date",
+        "sort-date-value",
+        "sort-dropdown-menu",
+        "sort-date-option",
+        "filter-divider",
+        "filters-container",
+        "filter-category",
+        "filter-option-list",
+        "filter-option",
+        "input-search-container",
+        "search-wrapper",
+        "search-input",
+        "search-icon",
+        "authors-list",
+        "authors-item",
+        "research",
+        "grid-container",
+        "research-grid",
+        "basic-cross",
+        "research-grid-overlay",
+        "research-card",
+        "card-article",
+        "research-content-type",
+        "research-content",
+        "research-image-content",
+        "invert-image",
+        "research-meta",
+        "research-date",
+        "research-authors",
+        "author-container",
+        "no-gap",
+        "research-image-meta",
+        "research-card-description",
+        "research-bottom",
+        "research-tags",
+        "research-tag",
+        "pagination",
+        "pagination-container",
+        "pagination-button",
+        "pagination-values",
+        "current-page",
+        "contact-section",
+        "item-newsletter",
+        "contact-heading",
+        "custom-substack-widget",
+        "csw-theme-custom",
+        "contact-grid",
+        "contact-bc",
+        "item-contact",
+        "contact-text",
+        "contact-email",
+        "contact-grid-mobile-container",
+        "contact-bc-mobile",
+        "contact-grid-mobile",
+        "footer-left",
+        "footer-right",
+        "foooter-row",
+        "social-link",
+        "sr-only",
+        "bsky-url",
+        "dd-link"
+      ],
+      "cssVariables": {
+        "--cc-cookie-category-expanded-block-bg": "#FCF7E3",
+        "--cc-btn-primary-hover-border-color": "#226b4b",
+        "--cc-btn-secondary-color": "#FCF7E3",
+        "--cc-webkit-scrollbar-bg": "#F3EED8",
+        "--cc-section-category-border": "#F3EED8",
+        "--cc-toggle-readonly-knob-icon-color": "#8EB2B2",
+        "--cc-bg": "#fffbea",
+        "--columnQuantity": "54",
+        "--cc-btn-secondary-hover-bg": "#69D282",
+        "--cc-toggle-enabled-icon-color": "#fffbea",
+        "--cc-btn-primary-hover-color": "#bbfcc7",
+        "--cc-btn-primary-hover-bg": "#226b4b",
+        "--cc-footer-color": "#4e6464",
+        "--cc-toggle-readonly-bg": "#8EB2B2",
+        "--cc-cookie-category-block-border": "#F3EED8",
+        "--cc-overlay-bg": "rgba(0,0,0,0.65)",
+        "--cc-toggle-disabled-icon-color": "#fffbea",
+        "--cc-webkit-scrollbar-hover-bg": "#226b4b",
+        "--cc-modal-transition-duration": "0.25s",
+        "--cc-btn-secondary-hover-border-color": "#226B4B",
+        "--cc-btn-secondary-bg": "#4E6464",
+        "--cc-modal-margin": "1rem",
+        "--cc-btn-primary-border-color": "transparent",
+        "--cc-separator-border-color": "#F3EED8",
+        "--cc-btn-border-radius": "0",
+        "--cc-toggle-on-bg": "#0a4938",
+        "--cc-toggle-off-knob-bg": "#fff",
+        "--mobileColumnQuantity": "24",
+        "--cc-cookie-category-expanded-block-hover-bg": "#F3EED8",
+        "--cc-cookie-category-block-hover-bg": "#FCF7E3",
+        "--font-merriweather": "\"Merriweather\",\"Merriweather Fallback\"",
+        "--cc-pm-toggle-border-radius": "0",
+        "--font-inter": "\"Inter\",\"Inter Fallback\"",
+        "--cc-footer-bg": "#4E6464",
+        "--cc-z-index": "2147483647",
+        "--cc-modal-border-radius": "0",
+        "--cc-cookie-category-block-bg": "#F3EED8",
+        "--cc-cookie-category-block-hover-border": "#F3EED8",
+        "--font-mono": "\"Roboto Mono\",monospace",
+        "--cc-secondary-color": "#4e6464",
+        "--cc-btn-primary-color": "#f9f1d8",
+        "--cc-toggle-readonly-knob-bg": "#fff",
+        "--cc-footer-border-color": "#F3EED8",
+        "--cc-btn-primary-bg": "#0a4938",
+        "--cc-btn-secondary-hover-color": "#226B4B",
+        "--cc-primary-color": "#293130",
+        "--cc-toggle-off-bg": "#667481",
+        "--cc-link-color": "#fffbea",
+        "--cc-btn-secondary-border-color": "transparent",
+        "--cc-font-family": "Inter,Arial,\"Helvetica Neue\",Helvetica,sans-serif",
+        "--cc-toggle-on-knob-bg": "#fff"
+      },
+      "images": [
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-research-bc.10fe5886.webp&w=1920&q=75",
+          "alt": "image",
+          "width": 1120,
+          "height": 373
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fhero-articles-mobile-bc.6bbe6bcc.webp&w=1920&q=75",
+          "alt": "image",
+          "width": 1000,
+          "height": 700
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FUK%2520Street%2520Mansion%2520Image%2520(1).webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2FUK%2520Street%2520Mansion%2520Image%2520(1).webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fimage.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fimage.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__24f8783a-4876-48ae-b49c-8556e8a28196_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__24f8783a-4876-48ae-b49c-8556e8a28196_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__0da41640-df5e-41c8-bd17-014a1d1e2a66_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_blueprint_style_black_and_white_line_drawing__0da41640-df5e-41c8-bd17-014a1d1e2a66_1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_passport_check_at_airport_line_drawing_black__dff75376-0683-4f58-9889-5dc149e49139_2-1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_passport_check_at_airport_line_drawing_black__dff75376-0683-4f58-9889-5dc149e49139_2-1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_supermarket_shelf_--sref_httpss.mj.runY5gX3g5_ef0ef73a-0b89-43b5-9d99-f55c6577b109_2.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_supermarket_shelf_--sref_httpss.mj.runY5gX3g5_ef0ef73a-0b89-43b5-9d99-f55c6577b109_2.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fvogon101_Modern_tram_running_in_Cambridge_black_and_white_line__7ef0da5e-9bdf-45ea-9c00-02f38e39a81c.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fvogon101_Modern_tram_running_in_Cambridge_black_and_white_line__7ef0da5e-9bdf-45ea-9c00-02f38e39a81c.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fhouse.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fhouse.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_architectural_blueprint_style_black_and_white_9c77a793-1a22-4961-a8e1-d41ca997e97c_3-1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 322,
+          "height": 322
+        },
+        {
+          "src": "https://britishprogress.org/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fbritishprogress_architectural_blueprint_style_black_and_white_9c77a793-1a22-4961-a8e1-d41ca997e97c_3-1.webp&w=1920&q=60",
+          "alt": "Research Image",
+          "width": 342,
+          "height": 240
+        }
+      ],
+      "svgs": [
+        {
+          "outerHTML": "<svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 ",
+          "width": null,
+          "height": null
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"10\" height=\"41\" viewBox=\"0 0 10 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_10166_3682\" fill=\"white\"><path d=\"M0 0.888672H10V20.8887H0V0.888672Z\"></path></mask><path d=\"M0 0.888672V-1.11133H-2V0.888672H0ZM0 2.88867H10V-1.11133H0V2.88867ZM2 20.8887V0.888672H-2V20.8887H2Z\" fill=\"#EBE2CC\" mask=\"url(#path-1-inside-1_10166_3682)\"></path><mask id=\"path-3-insi",
+          "width": "10",
+          "height": "41"
+        },
+        {
+          "outerHTML": "<svg width=\"10\" height=\"41\" viewBox=\"0 0 10 41\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_10166_3686\" fill=\"white\"><path d=\"M10 0.888672H0V20.8887H10V0.888672Z\"></path></mask><path d=\"M10 0.888672V-1.11133H12V0.888672H10ZM10 2.88867H0V-1.11133H10V2.88867ZM8 20.8887V0.888672H12V20.8887H8Z\" fill=\"#EBE2CC\" mask=\"url(#path-1-inside-1_10166_3686)\"></path><mask id=\"path-3-",
+          "width": "10",
+          "height": "41"
+        },
+        {
+          "outerHTML": "<svg width=\"20\" height=\"51\" viewBox=\"0 0 20 51\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_14006_511\" fill=\"white\"><path d=\"M0 0.5H20V20.5H0V0.5Z\"></path></mask><path d=\"M0 0.5V-1.5H-2V0.5H0ZM0 2.5H20V-1.5H0V2.5ZM2 20.5V0.5H-2V20.5H2Z\" fill=\"#F3EED8\" mask=\"url(#path-1-inside-1_14006_511)\"></path><mask id=\"path-3-inside-2_14006_511\" fill=\"white\"><path d=\"M0 30.5H20V50.",
+          "width": "20",
+          "height": "51"
+        },
+        {
+          "outerHTML": "<svg width=\"20\" height=\"51\" viewBox=\"0 0 20 51\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><mask id=\"path-1-inside-1_14006_516\" fill=\"white\"><path d=\"M20 0.5H0V20.5H20V0.5Z\"></path></mask><path d=\"M20 0.5V-1.5H22V0.5H20ZM20 2.5H0V-1.5H20V2.5ZM18 20.5V0.5H22V20.5H18Z\" fill=\"#F3EED8\" mask=\"url(#path-1-inside-1_14006_516)\"></path><mask id=\"path-3-inside-2_14006_516\" fill=\"white\"><path d=\"M20 30.5",
+          "width": "20",
+          "height": "51"
+        },
+        {
+          "outerHTML": "<svg class=\"sort-arrow \" width=\"7\" height=\"4\" viewBox=\"0 0 7 4\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3.125 3.70312L0 0.574219H6.25391L3.125 3.70312Z\" fill=\"#0A4938\"></path></svg>",
+          "width": "7",
+          "height": "4"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"19\" viewBox=\"0 0 19 19\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M1 17.9883L7.2963 11.692M18 7.28458C18 10.7619 15.1811 13.5809 11.7037 13.5809C8.22635 13.5809 5.40741 10.7619 5.40741 7.28458C5.40741 3.80723 8.22635 0.988281 11.7037 0.988281C15.1811 0.988281 18 3.80723 18 7.28458Z\" stroke=\"#4E6464\"></path></svg>",
+          "width": "19",
+          "height": "19"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "tag": "div",
+        "classes": "articles-page",
+        "id": "",
+        "bg": "rgb(255, 251, 234)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "ResearchSpotlight ResearchSpotlight ResearchFilterSort by date:LatestOldestContent TypeBriefingRepor",
+        "children": [
+          {
+            "tag": "section",
+            "classes": "page-header ",
+            "id": "",
+            "bg": "rgb(10, 73, 56)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Research",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "page-header-grid-layer",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Research",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": "sub-title-container mobile hide-desktop",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Spotlight Research",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "section-title sub-title",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Spotlight Research",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": "section-title mobile hide-mobile",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Spotlight Research",
+            "children": [
+              {
+                "tag": "svg",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "h2",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(10, 73, 56)",
+                "padding": "5px 0px",
+                "margin": "0px",
+                "textPreview": "Spotlight Research",
+                "children": []
+              },
+              {
+                "tag": "svg",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "classes": "research-filters",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "50px 53.3333px 0px",
+            "margin": "0px",
+            "textPreview": "FilterSort by date:LatestOldestContent TypeBriefingReportArticleVideoPolicy AreaPublic financesBusin",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "research-filters-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 0px 15px",
+                "margin": "0px",
+                "textPreview": "FilterSort by date:LatestOldest",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "filter-divider ",
+                "id": "",
+                "bg": "rgb(142, 178, 178)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "filters-container ",
+                "id": "",
+                "bg": "rgb(255, 251, 234)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 20px",
+                "margin": "0px",
+                "textPreview": "Content TypeBriefingReportArticleVideoPolicy AreaPublic financesBusiness EnvironmentWaterNuclearInno",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "selected-filters mobile",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "research",
+            "id": "",
+            "bg": "rgb(255, 251, 234)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 53.3333px 55px",
+            "margin": "0px",
+            "textPreview": "briefingThe next big lever: street votesApril 17, 2026James HowatKane Emerson...Street votes allow n",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "grid-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "45px 0px 0px",
+                "margin": "0px",
+                "textPreview": "briefingThe next big lever: street votesApril 17, 2026James HowatKane Emerson...Street votes allow n",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "pagination",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 53.3333px 55px",
+            "margin": "0px",
+            "textPreview": "Back1 / 6Next",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "pagination-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Back1 / 6Next",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "contact-section",
+            "id": "",
+            "bg": "rgb(10, 73, 56)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Research Updates Stay up to date with our research SubmitContact Us For more information about our i",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "item-newsletter mobile  ",
+                "id": "",
+                "bg": "rgb(255, 251, 234)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Research Updates Stay up to date with our research Submit",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid desktop",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid-mobile-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 16px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "item-contact mobile",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "fonts": {
+      "fontRelated": [
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/2f24207729e50a12.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/14248335f9d42b47.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/f225523e5003b8ad.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/28e9ac19ef5c37d1.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/ed9f7f2598cb491a.css"
+        }
+      ],
+      "fontFaces": []
+    }
+  },
+  {
+    "url": "https://britishprogress.org/team",
+    "label": "team",
+    "title": "",
+    "design": {
+      "documentRoot": {
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "lineHeight": "32px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "letterSpacing": "normal"
+      },
+      "sampleElements": {},
+      "headings": {
+        "h1": [],
+        "h2": [
+          {
+            "text": "Centre for British Progress",
+            "classes": "",
+            "fontFamily": "\"Inter Tight\", sans-serif",
+            "fontSize": "25.6288px",
+            "fontWeight": "550",
+            "lineHeight": "32px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 49)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "The URL you've requested could not be found, if you think this URL should work please let us know by sending an email to",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "34.6288px",
+            "fontWeight": "200",
+            "lineHeight": "48.4803px",
+            "letterSpacing": "normal",
+            "color": "rgb(41, 49, 48)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h3": [
+          {
+            "text": "Stay up to date with our research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "35.3142px",
+            "fontWeight": "300",
+            "lineHeight": "38.8456px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          },
+          {
+            "text": "Stay up to date with our research",
+            "classes": "",
+            "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+            "fontSize": "35.3142px",
+            "fontWeight": "300",
+            "lineHeight": "38.8456px",
+            "letterSpacing": "normal",
+            "color": "rgb(10, 73, 56)",
+            "textTransform": "none",
+            "marginTop": "0px",
+            "marginBottom": "0px"
+          }
+        ],
+        "h4": [],
+        "h5": [],
+        "h6": []
+      },
+      "links": [
+        {
+          "href": "/",
+          "text": "Centre for British Progress",
+          "classes": "logo",
+          "fontFamily": "\"Inter Tight\", sans-serif",
+          "fontSize": "25.6288px",
+          "fontWeight": "550",
+          "color": "rgb(41, 49, 49)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/about",
+          "text": "About",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/opportunities",
+          "text": "Opportunities",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/contact",
+          "text": "Contact",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "#",
+          "text": "Search",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/research",
+          "text": "Research",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "href": "/uk-day-one",
+          "text": "UK Day One",
+          "classes": "",
+          "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+          "fontSize": "16px",
+          "fontWeight": "300",
+          "color": "rgb(10, 73, 56)",
+          "textDecoration": "none",
+          "padding": "0px",
+          "borderRadius": "0px",
+          "backgroundColor": "rgba(0, 0, 0, 0)"
+        }
+      ],
+      "buttons": [
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "burger-menu ",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgb(239, 239, 239)",
+          "padding": "1px 6px",
+          "border": "2px outset rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "none"
+        },
+        {
+          "selector": "button",
+          "text": "",
+          "classes": "",
+          "fontFamily": "Arial",
+          "fontSize": "13.3333px",
+          "fontWeight": "400",
+          "letterSpacing": "normal",
+          "textTransform": "none",
+          "color": "rgb(0, 0, 0)",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "padding": "1px 6px",
+          "border": "0px none rgb(0, 0, 0)",
+          "borderRadius": "0px",
+          "boxShadow": "none",
+          "display": "flex"
+        }
+      ],
+      "nav": {
+        "tag": "header",
+        "classes": "",
+        "fontFamily": "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "fontSize": "18px",
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(255, 251, 234)",
+        "padding": "26.5px 45px",
+        "height": "80px",
+        "position": "sticky",
+        "display": "flex",
+        "innerHTML": "<a class=\"logo\" href=\"/\"><span class=\"logo-svg __className_84aefc\"><svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 178.639L86.3961 120.713ZM183.277 23.7559L130.672 76.4024L122.954 69.4697L171.414 20.9881L183.277 23.7559Z\" fill=\"#283131\"></path></svg></span><h2>Centre for British Progress</h2></a><nav class=\"desktop-nav \"><ul><li class=\"\"><a href=\"/research\">Research</a></li><li class=\"\"><a href=\"/uk-day-one\">UK Day One</a></li><li class=\"\"><a href=\"/about\">About</a></li><li class=\"\"><a href=\"/opportunities\">Opportunities</a></li><li class=\"\"><a href=\"/contact\">Contact</a></li><li id=\"search-container\" class=\"\" style=\"width:auto\"><a href=\"#\" id=\"search-link\" class=\"\">Search</a><div id=\"search-input-container\"><button id=\"close-search-button\" aria-label=\"Close search\"><svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg></button><input type=\"text\" placeholder=\"Search\" class=\"header-input\" style=\"\"><button id=\"search-button\" aria-label=\"Search\"><svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg></button></div></li></ul></nav><button class=\"burger-menu \" aria-label=\"Open navigation menu\" aria-expanded=\"false\"><div></div><div></div><div></div></button><nav class=\"mobile-nav \"><ul><li class=\"\"><a href=\"/r"
+      },
+      "colors": [
+        "rgb(0, 0, 0)",
+        "rgb(255, 251, 234)",
+        "rgb(255, 255, 255)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(41, 49, 49)",
+        "rgb(41, 49, 49)",
+        "rgb(10, 73, 56)",
+        "rgb(47, 79, 79)",
+        "rgb(47, 79, 79) rgb(47, 79, 79) rgb(10, 73, 56)",
+        "rgb(239, 239, 239)",
+        "rgb(243, 238, 216)",
+        "rgb(41, 49, 48)",
+        "rgb(78, 100, 100)",
+        "rgb(249, 241, 216)",
+        "rgba(0, 0, 0, 0)",
+        "rgb(58, 141, 93) rgb(255, 255, 255) rgb(255, 255, 255)",
+        "rgb(41, 49, 49) rgb(41, 49, 49) rgb(10, 73, 56)",
+        "rgb(58, 141, 93) rgb(255, 255, 255)",
+        "rgb(58, 141, 93)",
+        "rgb(129, 244, 149)",
+        "rgb(255, 255, 255) rgb(255, 255, 255) rgb(255, 255, 255) rgb(58, 141, 93)"
+      ],
+      "fontFamilies": [
+        "\"Times New Roman\"",
+        "Inter, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "\"Inter Tight\", sans-serif",
+        "\"Inter Tight\", \"Inter Tight Fallback\"",
+        "Arial"
+      ],
+      "fontSizes": [
+        "35.3142px",
+        "34.6288px",
+        "25.6288px",
+        "23.7208px",
+        "19.2208px",
+        "18px",
+        "16px",
+        "15.0642px",
+        "14.8925px",
+        "14.7208px",
+        "13.3333px",
+        "12.8142px"
+      ],
+      "fontWeights": [
+        "400",
+        "550",
+        "300",
+        "200",
+        "600",
+        "700"
+      ],
+      "allClasses": [
+        "logo",
+        "logo-svg",
+        "__className_84aefc",
+        "desktop-nav",
+        "header-input",
+        "burger-menu",
+        "mobile-nav",
+        "not-found-page",
+        "cookies-page",
+        "section-divider",
+        "undefined",
+        "section-grid-top",
+        "grid-overlay",
+        "grid-cell",
+        "gradient-element-top",
+        "basic-cross",
+        "cross-1",
+        "cross-2",
+        "cross-3",
+        "cross-4",
+        "page-description",
+        "main-button",
+        "contact-section",
+        "item-newsletter",
+        "mobile",
+        "contact-heading",
+        "custom-substack-widget",
+        "csw-theme-custom",
+        "contact-grid",
+        "desktop",
+        "contact-bc",
+        "item-contact",
+        "contact-text",
+        "contact-email",
+        "contact-grid-mobile-container",
+        "contact-bc-mobile",
+        "contact-grid-mobile",
+        "footer-left",
+        "footer-right",
+        "foooter-row",
+        "social-link",
+        "sr-only",
+        "bsky-url",
+        "dd-link"
+      ],
+      "cssVariables": {
+        "--font-mono": "\"Roboto Mono\",monospace",
+        "--mobileColumnQuantity": "24",
+        "--columnQuantity": "54"
+      },
+      "images": [],
+      "svgs": [
+        {
+          "outerHTML": "<svg viewBox=\"0 0 200 200\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M86.3961 120.713L79.1208 113.371L91.5521 101.037L101.573 104.516L86.4431 120.717L99.4969 199.66L114.45 114.452L199.676 99.487L114.44 85.3721L113.384 79.3576L113.344 79.0837L113.337 79.0911L99.5039 0.3125L85.4118 85.4109L0.328125 99.4801L79.1342 113.309L15.6108 176.861L28.5154 ",
+          "width": null,
+          "height": null
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"13\" height=\"12\" viewBox=\"0 0 13 12\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 0.5L12 11.5M12 0.5L1 11.5\" stroke=\"#0A4938\"></path></svg>",
+          "width": "13",
+          "height": "12"
+        },
+        {
+          "outerHTML": "<svg width=\"19\" height=\"18\" viewBox=\"0 0 19 18\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\"><path d=\"M1 17.5L7.2963 11.2037M18 6.7963C18 10.2736 15.1811 13.0926 11.7037 13.0926C8.22635 13.0926 5.40741 10.2736 5.40741 6.7963C5.40741 3.31895 8.22635 0.5 11.7037 0.5C15.1811 0.5 18 3.31895 18 6.7963Z\" stroke=\"#0A4938\"></path></svg>",
+          "width": "19",
+          "height": "18"
+        },
+        {
+          "outerHTML": "<svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" role=\"img\"><path d=\"M14.3351 0.351562C14.7777 0.351563 15.2021 0.527386 15.5151 0.840353C15.8281 1.15332 16.0039 1.5778 16.0039 2.0204V13.7023C16.0039 14.1449 15.8281 14.5693 15.5151 14.8823C15.2021 15.1953 14.7777 15.3711 14.3351 15.3711H2.65321C2.21061 15.3711 1.78613 15.1953 1.47317",
+          "width": "16",
+          "height": "16"
+        },
+        {
+          "outerHTML": "<svg width=\"15\" height=\"16\" viewBox=\"0 0 15 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" role=\"img\"><path d=\"M14.0148 3.60449H0.015625V5.49546H14.0148V3.60449Z\" fill=\"#FFFBEA\"></path><path d=\"M0.015625 7.20801V15.9998L7.01491 12.0734L14.0154 15.9998V7.20801H0.015625Z\" fill=\"#FFFBEA\"></path><path d=\"M14.0148 0H0.015625V1.89066H14.0148V0Z\" fill=\"#FFFBEA\"></path></svg>",
+          "width": "15",
+          "height": "16"
+        },
+        {
+          "outerHTML": "<svg width=\"15\" height=\"16\" viewBox=\"0 0 15 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\" aria-hidden=\"true\" role=\"img\"><path d=\"M8.93669 6.85221L14.517 0.5H13.1951L8.34768 6.0144L4.47891 0.5H0.015625L5.86725 8.83955L0.015625 15.5H1.33752L6.45326 9.67535L10.5399 15.5H15.0031M1.81463 1.47619H3.84543L13.1941 14.5718H11.1628\" fill=\"#FFFBEA\"></path></svg>",
+          "width": "15",
+          "height": "16"
+        },
+        {
+          "outerHTML": "<svg fill=\"none\" viewBox=\"0 0 64 57\" width=\"17.5\" height=\"16\" aria-hidden=\"true\" role=\"img\"><path fill=\"#FFFBEA\" d=\"M13.873 3.805C21.21 9.332 29.103 20.537 32 26.55v15.882c0-.338-.13.044-.41.867-1.512 4.456-7.418 21.847-20.923 7.944-7.111-7.32-3.819-14.64 9.125-16.85-7.405 1.264-15.73-.825-18.014-9.015C1.12 23.022 0 8.51 0 6.55 0-3.268 8.579-.182 13.873 3.805ZM50.127 3.805C42.79 9.332 34.897 20.53",
+          "width": "17.5",
+          "height": "16"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "tag": "div",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "",
+        "children": []
+      },
+      {
+        "tag": "header",
+        "classes": "",
+        "id": "",
+        "bg": "rgb(255, 251, 234)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "26.5px 45px",
+        "margin": "0px",
+        "textPreview": "Centre for British ProgressResearchUK Day OneAboutOpportunitiesContactSearchResearchUK Day OneAboutO",
+        "children": [
+          {
+            "tag": "a",
+            "classes": "logo",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(41, 49, 49)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Centre for British Progress",
+            "children": [
+              {
+                "tag": "span",
+                "classes": "logo-svg __className_84aefc",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(41, 49, 49)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "h2",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(41, 49, 49)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Centre for British Progress",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "nav",
+            "classes": "desktop-nav ",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "ResearchUK Day OneAboutOpportunitiesContactSearch",
+            "children": [
+              {
+                "tag": "ul",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "ResearchUK Day OneAboutOpportunitiesContactSearch",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "button",
+            "classes": "burger-menu ",
+            "id": "",
+            "bg": "rgb(239, 239, 239)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "1px 6px",
+            "margin": "0px",
+            "textPreview": "",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(0, 0, 0)",
+                "padding": "0px",
+                "margin": "4px 0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(0, 0, 0)",
+                "padding": "0px",
+                "margin": "4px 0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(0, 0, 0)",
+                "padding": "0px",
+                "margin": "4px 0px",
+                "textPreview": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "nav",
+            "classes": "mobile-nav ",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "ResearchUK Day OneAboutOpportunitiesContactSearch",
+            "children": [
+              {
+                "tag": "ul",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "ResearchUK Day OneAboutOpportunitiesContactSearch",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "classes": "not-found-page cookies-page",
+        "id": "",
+        "bg": "rgb(255, 251, 234)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "60px 0px 0px",
+        "margin": "0px",
+        "textPreview": "The URL you've requested could not be found, if you think this URL should work please let us know by",
+        "children": [
+          {
+            "tag": "div",
+            "classes": "section-divider undefined",
+            "id": "",
+            "bg": "rgb(255, 251, 234)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px 53.3333px",
+            "margin": "0px",
+            "textPreview": "",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "section-grid-top",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "page-description",
+            "id": "",
+            "bg": "rgb(255, 251, 234)",
+            "color": "rgb(41, 49, 49)",
+            "padding": "50px 53.3333px 60px",
+            "margin": "0px",
+            "textPreview": "The URL you've requested could not be found, if you think this URL should work please let us know by",
+            "children": [
+              {
+                "tag": "h2",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(41, 49, 48)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "The URL you've requested could not be found, if you think this URL should work please let us know by",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(78, 100, 100)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Feel free to use the navigation bar above to find what you're looking forRETURN HOME",
+                "children": []
+              }
+            ]
+          },
+          {
+            "tag": "section",
+            "classes": "contact-section",
+            "id": "",
+            "bg": "rgb(10, 73, 56)",
+            "color": "rgb(255, 255, 255)",
+            "padding": "0px",
+            "margin": "68.5312px 0px 0px",
+            "textPreview": "Research Updates Stay up to date with our research SubmitContact Us For more information about our i",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "item-newsletter mobile  ",
+                "id": "",
+                "bg": "rgb(255, 251, 234)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Research Updates Stay up to date with our research Submit",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid desktop",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "contact-grid-mobile-container",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "0px 16px",
+                "margin": "0px",
+                "textPreview": "",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "item-contact mobile",
+                "id": "",
+                "bg": "rgb(10, 73, 56)",
+                "color": "rgb(255, 255, 255)",
+                "padding": "30px 53.3333px",
+                "margin": "0px",
+                "textPreview": "Contact Us For more information about our initiative, partnerships, or support, get in touch with us",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "footer",
+        "classes": "",
+        "id": "",
+        "bg": "rgb(41, 49, 49)",
+        "color": "rgb(255, 251, 234)",
+        "padding": "29px 53.3333px",
+        "margin": "0px",
+        "textPreview": "© Centre for British Progress 2025Privacy PolicyCookie PolicyTerms and ConditionsLinkedInNewsletterX",
+        "children": [
+          {
+            "tag": "div",
+            "classes": "footer-left",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 251, 234)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "© Centre for British Progress 2025",
+            "children": []
+          },
+          {
+            "tag": "div",
+            "classes": "footer-right",
+            "id": "",
+            "bg": "rgba(0, 0, 0, 0)",
+            "color": "rgb(255, 251, 234)",
+            "padding": "0px",
+            "margin": "0px",
+            "textPreview": "Privacy PolicyCookie PolicyTerms and ConditionsLinkedInNewsletterX (Twitter)BlueskyWebsite designed ",
+            "children": [
+              {
+                "tag": "div",
+                "classes": "foooter-row",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 251, 234)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "Privacy PolicyCookie PolicyTerms and Conditions",
+                "children": []
+              },
+              {
+                "tag": "div",
+                "classes": "foooter-row",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 251, 234)",
+                "padding": "0px",
+                "margin": "0px",
+                "textPreview": "LinkedInNewsletterX (Twitter)Bluesky",
+                "children": []
+              },
+              {
+                "tag": "a",
+                "classes": "dd-link",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 251, 234)",
+                "padding": "0px",
+                "margin": "0px 0px 0px 20px",
+                "textPreview": "Website designed by AND-NOW",
+                "children": []
+              },
+              {
+                "tag": "a",
+                "classes": "dd-link",
+                "id": "",
+                "bg": "rgba(0, 0, 0, 0)",
+                "color": "rgb(255, 251, 234)",
+                "padding": "0px",
+                "margin": "0px 0px 0px 20px",
+                "textPreview": "Built by Kappa",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "_R_",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "(self.__next_f=self.__next_f||[]).push([0])",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n2:I[87555,[],\\\"\\\"]\\n3:I[31295,[],\\\"\\\"]\\n6:I[59665,[],",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"0:{\\\"P\\\":null,\\\"b\\\":\\\"-3XHQ_apmsDbCCD4PZlN1\\\",\\\"p\\\":\\\"\\\",\\\"c\\\":[\\\"\\\",\\\"team\\\"",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"b:[[\\\"$\\\",\\\"meta\\\",\\\"0\\\",{\\\"charSet\\\":\\\"utf-8\\\"}],[\\\"$\\\",\\\"meta\\\",\\\"1\\\",{\\\"na",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"10:I[21557,[\\\"5997\\\",\\\"static/chunks/5997-ad5ba8329fcc8799.js\\\",\\\"9559\\\",\\\"st",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"4:[[\\\"$\\\",\\\"$L10\\\",null,{}],[\\\"$\\\",\\\"div\\\",null,{\\\"className\\\":\\\"not-found-pa",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"5:[[\\\"$\\\",\\\"$L10\\\",null,{}],[\\\"$\\\",\\\"div\\\",null,{\\\"className\\\":\\\"not-found-pa",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"16:T482,\"])",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"M14.3351 0.351562C14.7777 0.351563 15.2021 0.527386 15.5151 0.840353C15.8281 ",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"15:[\\\"$\\\",\\\"footer\\\",null,{\\\"children\\\":[[\\\"$\\\",\\\"div\\\",null,{\\\"className\\\":\\",
+        "children": []
+      },
+      {
+        "tag": "script",
+        "classes": "",
+        "id": "",
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "textPreview": "self.__next_f.push([1,\"1a:T482,\"])",
+        "children": []
+      }
+    ],
+    "fonts": {
+      "fontRelated": [
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/f225523e5003b8ad.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/28e9ac19ef5c37d1.css"
+        },
+        {
+          "rel": "stylesheet",
+          "href": "/_next/static/css/2c7861f6c1bd182a.css"
+        },
+        {
+          "rel": "preload",
+          "href": "/_next/static/css/2f24207729e50a12.css"
+        },
+        {
+          "rel": "preload",
+          "href": "/_next/static/css/14248335f9d42b47.css"
+        },
+        {
+          "rel": "preload",
+          "href": "/_next/static/css/a6154b4307881448.css"
+        }
+      ],
+      "fontFaces": []
+    }
+  }
+]
