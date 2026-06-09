@@ -11,16 +11,18 @@ A one-page campaigning website explaining **street votes** — a planning idea t
 The site walks a visitor through four ideas, top to bottom:
 
 1. **Hero** — a one-line pitch ("More homes, street by street.") with a blueprint-style illustration and a couple of standout endorsement quotes.
-2. **What it is / How it works** — plain-English explanation of street votes, with a four-step process diagram.
-3. **Endorsements** — a wall of public quotes from MPs, peers, academics, architects, journalists and campaigners across the political spectrum. The point is to demonstrate cross-aisle support.
-4. **Supporters & International** — logos of organisations backing the idea, and a short note that the idea is being picked up internationally (New Zealand, Canada, US, Ireland).
-5. **Contact / newsletter signup.**
+2. **Backed by** — a short "credibility strip" of six lead supporter logos, high up the page so it's seen early.
+3. **What it is / How it works** — plain-English explanation of street votes, with a four-step process diagram.
+4. **Endorsements** — a wall of public quotes from MPs, peers, academics, architects, journalists and campaigners across the political spectrum. The point is to demonstrate cross-aisle support.
+5. **Supporters & International** — the full wall of organisation logos backing the idea (logo only, no names), and a short note that the idea is being picked up internationally (New Zealand, Canada, US, Ireland).
+6. **Contact / newsletter signup.**
 
 A few things worth knowing in your head before you direct any changes:
 
 - The **visual style is deliberate**: dark green background, off-white "paper" cream, neon-green hairlines that mimic an architect's blueprint, and small `+` crosshair markers in the corners of cards. This is the "Centre for British Progress house style" — please don't restyle it casually.
 - The **endorsement quotes come from a Google Sheet** that's manually exported to a CSV in this repo. They get sanitised and grouped by sector at build time. See "Updating endorsement quotes" below.
 - The site has **no backend** and no database. Everything is generated as static files at build time. The newsletter signup form is currently a stub (it pretends to submit and shows a thank-you message) — it isn't actually capturing emails yet.
+- **Supporter logos live in two places.** Six lead logos in the "Backed by" strip (high up), and the full coalition lower down — both **logos only, no names**. All logo files sit in `public/supporters/`. Logos now show in their **natural brand colours** on the cream paper (an earlier version flattened them all to one ink colour, which broke multi-colour and white logos). To add/remove/reorder a supporter, ask Claude — it edits the `backers` strip and/or the `logo-wall` grid in `index.html`.
 
 ## How to make changes
 
@@ -37,6 +39,7 @@ You'll mostly do this by asking Claude Code. A typical flow:
 - "Show me where the endorsements section is built."
 - "Add a new endorsement quote from Jane Smith MP — quote is '…', role is 'Labour MP for Anywhere'."
 - "Swap out the Centre for Cities logo for a new SVG I'll drop in `public/supporters/`."
+- "Add [organisation] to the supporters wall" / "move [organisation] up into the lead 'Backed by' strip."
 - "Change the hero headline from 'More homes, street by street.' to '…'."
 - "Run the site locally so I can see my change in the browser."
 - "Wire the newsletter form up to Mailchimp — here's the form action URL."

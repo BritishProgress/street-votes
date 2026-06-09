@@ -87,10 +87,10 @@ function renderQuoteCard(q, { featured = false } = {}) {
 }
 
 // Pick which quotes get hero billing — by exact `name` match.
-// Cross-spectrum default: Labour MP, Guardian voice, sector authority.
+// Cross-spectrum default: Labour MP, climate/economics voice, sector authority.
 const FEATURED_NAMES = [
   'Yuan Yang MP',
-  'Sir Simon Jenkins',
+  'Mirte Boot',
   'Toby Lloyd',
 ]
 
