@@ -20,9 +20,15 @@ function loadQuotes() {
   }
 }
 
-// Optional avatar override per quote name. Drop a square image at the absolute
-// public path and it will be picked up. Missing entries → initials monogram.
-const AVATARS = {}
+// Optional avatar override per quote name. Drop a square image in
+// public/avatars/ and map the exact `name` to it here. Path is relative
+// (matches base: './'). Missing entries → initials monogram; a broken image
+// also falls back to initials via the onerror handler in renderQuoteCard.
+const AVATARS = {
+  'Yuan Yang MP': './avatars/yuan-yang.jpg',
+  'Mirte Boot': './avatars/mirte-boot.jpg',
+  'Toby Lloyd': './avatars/toby-lloyd.jpg',
+}
 
 function initialsFor(name) {
   return name
@@ -94,14 +100,135 @@ const FEATURED_NAMES = [
   'Toby Lloyd',
 ]
 
+// These three headline endorsers lead the wall (its first row), in this order.
+// They also appear in the featured band above — intended.
+const WALL_LEAD = [
+  'Mirte Boot',
+  'Yuan Yang MP',
+  'Toby Lloyd',
+]
+
+// Endorsements wall order — mirrors the YIMBY Alliance street-votes page
+// (https://yimbyalliance.org/street-votes/), captured as a fixed snapshot.
+// Wall cards render in this exact sequence; any quote whose name is not
+// listed (e.g. a newly added one) is appended at the end so it never drops.
+const WALL_ORDER = [
+  'Tom Rutland MP',
+  'Alistair Strathern MP',
+  'Green Alliance',
+  'Rt Revd Dr Guli Francis-Dehqani',
+  'Ben Judah',
+  'Chris Curtis',
+  'Josh Simons',
+  'Issy Waite',
+  'JP Spencer',
+  'Rabbi Motty Pinter',
+  'Jamie Ratcliff',
+  'Jay Morton',
+  'George Eaton',
+  'Stella Tsantekidou',
+  'Matt Clifford',
+  'Tobias Phibbs',
+  'Roger Geffen',
+  'Max Mosley',
+  'Tito Molokwu',
+  'David Lawrence',
+  'Dan Wilson Craw',
+  'Joe Dharampal-Hornby',
+  'Kane Emerson',
+  'Stian Westlake',
+  'Russell Curtis',
+  'Marc Harris',
+  'Val Bossman-Quarshie',
+  'Reuben Young',
+  'Jonathan Haskel',
+  'Geeta Nanda',
+  'Nick Hutchings',
+  'Christopher Boyle KC',
+  'Sarah Anderson',
+  'David McWilliams',
+  'Sam Dumitriu',
+  'Paul Brocklehurst',
+  'Jon Tabbush',
+  'Neil Cameron KC',
+  'Francis Terry',
+  'Fields in Trust',
+  'Ben Derbyshire',
+  'Sally Copley',
+  'Amelia Stewart',
+  'Shreya Nanda',
+  'Andrew Bennett',
+  'Clare Foges',
+  'Chris Todd',
+  'Rico Wojtulewicz',
+  'Tony Travers',
+  'Peter Murray',
+  'Nicholas Boys Smith',
+  'David Milner',
+  'Philip Salter',
+  'Sir Simon Jenkins',
+  'Shaun Spiers',
+  'Nicky Gavron',
+  'Ben Glover',
+  'John Fingleton',
+  'Andy Street',
+  'Stephen Bush',
+  'Royal Town Planning Institute',
+  'Dr Edward Shepherd',
+  'Mark Pennington',
+  'Matthew Lloyd',
+  'Peter Franklin',
+  'Liam Halligan',
+  'Tom Wilson',
+  'Guilherme Rodrigues & Anthony Breach',
+  'Ike Ijeh',
+  'Bright Blue',
+  'The Lord Haskel',
+  'Tom Chance',
+  'Karl Sharro',
+  'Fr Andrew Pinsent',
+  'Trina Lynksey',
+  'Philip Barnes',
+  'Dr Billy Christmas',
+  'Ryan Shorthouse',
+  'Yolande Barnes',
+  'Prof. Robert Adam',
+  'Tyler Cowen',
+  'Rachel Wolf',
+  'Rosie Pearson',
+  'Richard Blyth',
+  'Dr Riëtte Oosthuizen',
+  'Lord Taylor of Goss Moor',
+  'John Myers',
+  'Anya Martin',
+  'Rose Grayston',
+  'Harriet Wennberg',
+  'Philip Box',
+  'Paul Thornton',
+  'Brian Berry',
+  'Matt Bowker',
+  'Christopher Katkowski KC',
+  'Andrew Montague',
+]
+
 function injectQuotes(html) {
   const quotes = loadQuotes()
 
-  const featured = FEATURED_NAMES
-    .map((n) => quotes.find((q) => q.name === n))
-    .filter(Boolean)
-  const featuredSet = new Set(featured)
-  const wall = quotes.filter((q) => !featuredSet.has(q))
+  const find = (n) => quotes.find((q) => q.name === n)
+
+  const featured = FEATURED_NAMES.map(find).filter(Boolean)
+
+  // The wall is a row-based grid, so this list IS the reading order
+  // (left-to-right, top-to-bottom). The three headliners lead, then the rest
+  // in WALL_ORDER. Duplicates are skipped; anything not listed is appended so
+  // a newly added quote never silently drops.
+  const wall = []
+  const seen = new Set()
+  for (const n of [...WALL_LEAD, ...WALL_ORDER]) {
+    const q = find(n)
+    if (q && !seen.has(n)) { wall.push(q); seen.add(n) }
+  }
+  for (const q of quotes) if (!seen.has(q.name)) { wall.push(q); seen.add(q.name) }
 
   const featuredHtml = featured.map((q) => renderQuoteCard(q, { featured: true })).join('\n')
   const wallHtml = wall.map((q) => renderQuoteCard(q)).join('\n')

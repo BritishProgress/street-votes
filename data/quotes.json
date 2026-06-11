@@ -63,13 +63,6 @@
     "category": "Academia"
   },
   {
-    "name": "Prof. Tony Travers",
-    "role": "",
-    "org": "London School of Economics",
-    "quote": "As the Outer London Commission showed, there is immense potential to make better use of waste or derelict land near to public transport. This is a thoughtful proposal on how to do that with community support.",
-    "category": "Academia"
-  },
-  {
     "name": "David McWilliams",
     "role": "Economist, former Central Banker, Adjunct Professor of Global Economics",
     "org": "Trinity College Dublin",
@@ -196,6 +189,13 @@
     "category": "Community"
   },
   {
+    "name": "Rabbi Motty Pinter",
+    "role": "Director of Communal Affairs",
+    "org": "Chinuch UK",
+    "quote": "Street votes are an extremely important proposal that will help our community and others address severe overcrowding and meet the needs of families. Our current planning processes are slow and unresponsive. Resident-led solutions like street votes and upwards extensions will empower communities to solve the housing shortage.",
+    "category": "Community"
+  },
+  {
     "name": "Green Alliance",
     "role": "",
     "org": "Green Alliance",
@@ -249,6 +249,13 @@
     "role": "",
     "org": "PricedOut",
     "quote": "Too often housing is seen as being imposed on a community, rather than planned with them… a new system, designed to bring in the local community to help determine what sort of building is needed in an area as well as, crucially, share in the economic benefits from doing so would help encourage building and improve the tone of the housing debate. Policies like Street Votes represent the first real attempt to reckon with this issue, ideas which should be taken forward by Labour.",
+    "category": "Housing"
+  },
+  {
+    "name": "Rt Revd Dr Guli Francis-Dehqani",
+    "role": "Bishop of Chelmsford and Lead Bishop for Housing",
+    "org": "",
+    "quote": "Street Votes has the potential to mobilise local people to reimagine their own street or neighbourhood, transforming them from passive ‘recipients’ of development imposed by others to active leaders who design and approve the housing and community facilities which they want and need. This could contribute to meeting local housing need – and in a way that corresponds with the values for good housing set out in the Church of England’s Coming Home report.",
     "category": "Housing"
   },
   {
@@ -371,10 +378,10 @@
     "category": "Other"
   },
   {
-    "name": "Tom Rutland",
-    "role": "",
-    "org": "",
-    "quote": "Building more homes in the places they are most needed, especially in our large cities, is essential if we want to raise living standards and grow the economy. Street Votes are an interesting proposal that could help unlock smaller brownfield sites, while giving local people more say over how their area evolves.",
+    "name": "Tom Chance",
+    "role": "Chief Executive",
+    "org": "Community Land Trust Network",
+    "quote": "Community Land Trusts have demonstrated their enormous potential to provide affordable, high-quality homes and neighbourhoods. I would welcome street votes as a democratic means for Community Land Trusts to be able to bring forward their plans with more ease and certainty.",
     "category": "Other"
   },
   {
@@ -421,7 +428,7 @@
   },
   {
     "name": "Yuan Yang MP",
-    "role": "Labour MP for Earley and Woodley, Secretary of Tribune Group, Founder of the Living Standards Coalition, Founder of Rethinking Economics",
+    "role": "Labour MP for Earley and Woodley, Secretary of Tribune Group, Founder of Rethinking Economics",
     "org": "",
     "quote": "The housing crisis cannot be addressed alone by large builders and big schemes. Street Votes are a practical way to give communities more control over the future of their area. In some places that might mean new homes; in others, different rules or no change at all. They offer a way to strengthen local consent while giving more opportunities for small builders to do their bit to address Britain’s housing shortage.",
     "category": "Politics"
@@ -442,7 +449,7 @@
   },
   {
     "name": "Josh Simons",
-    "role": "Labour MP for Makerfield",
+    "role": "Former Labour MP for Makerfield",
     "org": "",
     "quote": "People across the country want more housing. To build more houses, we should give voice to the silent majority — allow residents to chose and champion new homes by giving people a say over developments on their streets. If ordinary people control the future of the places they live, we can wrest control from the vocal minority and get Britain building again.",
     "category": "Politics"
@@ -462,8 +469,22 @@
     "category": "Politics"
   },
   {
+    "name": "Alistair Strathern MP",
+    "role": "Labour MP for Hitchin",
+    "org": "",
+    "quote": "After decades of inaction on housebuilding, it’s crucial that we tackle the housing crisis by building homes in a way that creates communities. Practical measures that give people a far more direct say on what development looks like for their area could be a powerful tool to help ensure neighbourhoods work for all residents – old and new.",
+    "category": "Politics"
+  },
+  {
+    "name": "Tom Rutland MP",
+    "role": "Labour MP for East Worthing and Shoreham",
+    "org": "",
+    "quote": "Building more homes in the places they are most needed, especially in our large cities, is essential if we want to raise living standards and grow the economy. Street Votes are an interesting proposal that could help unlock smaller brownfield sites, while giving local people more say over how their area evolves.",
+    "category": "Politics"
+  },
+  {
     "name": "Chris Curtis",
-    "role": "Labour MP for Milton Keynes North $ co-chair of Labour Growth Group",
+    "role": "Labour MP for Milton Keynes North & co-chair of Labour Growth Group",
     "org": "",
     "quote": "Street votes are a win-win: they give residents more power over their communities, while helping solve the housing crisis in the areas that need it most. We need to deliver far more homes, but this must come with local support. Street votes offer a way to do that fairly and effectively.",
     "category": "Politics"
@@ -511,13 +532,6 @@
     "category": "Politics"
   },
   {
-    "name": "Chris Curtis",
-    "role": "MP for Milton Keynes North",
-    "org": "",
-    "quote": "We have no choice but to go further… this promises a huge potential windfall of investment in communities and infrastructure.",
-    "category": "Politics"
-  },
-  {
     "name": "Sir Simon Jenkins",
     "role": "Guardian columnist, author, BBC broadcaster",
     "org": "",
@@ -546,13 +560,6 @@
     "category": "Press"
   },
   {
-    "name": "Tom Harwood",
-    "role": "Journalist and television presenter",
-    "org": "",
-    "quote": "The street votes proposal offers huge hope to young people by providing badly-needed homes.",
-    "category": "Press"
-  },
-  {
     "name": "Sarah Anderson",
     "role": "President",
     "org": "Cambridge Student Union",
@@ -574,10 +581,17 @@
     "category": "Think tank"
   },
   {
+    "name": "Tobias Phibbs",
+    "role": "",
+    "org": "Future of the Left",
+    "quote": "It has become popular in Westminster to lambast NIMBYs as small-minded and selfish. But developments are too often ugly, imposed from the top, and ignorant of local character and need – no wonder people object. Street Votes offer a possible way through: genuine street-level local democracy to encourage new homes where they are needed most. It also doesn’t cost a thing – so why not try?",
+    "category": "Think tank"
+  },
+  {
     "name": "Mirte Boot",
     "role": "Co-founder & UK Director",
     "org": "Carbon Balance Initiative",
-    "quote": "Meaningful discussion and collective decision-making—especially on neighborhood development that shapes our daily lives— form the backbone of true democracy. I'm excited about street votes giving communities the power to build, not just block, putting the financial benefits into residents' pockets while ensuring tenants have an equal voice in the process. And it's good for the climate too: more homes in established communities means less car dependency, more walkable neighborhoods, and communities empowered to make sustainable choices—all essential for achieving net zero.",
+    "quote": "Meaningful discussion and collective decision-making – especially on neighborhood development that shapes our daily lives – form the backbone of true democracy. I'm excited about street votes giving communities the power to build, not just block, putting the financial benefits into residents' pockets while ensuring tenants have an equal voice in the process.",
     "category": "Think tank"
   },
   {
@@ -599,6 +613,13 @@
     "role": "Director",
     "org": "Bright Blue",
     "quote": "Street votes would be a sensible step to improve housing supply and enhance the environment. By building gentle density in areas that are already developed we can reduce carbon emissions, protect green space and provide more homes in the areas that need it most.",
+    "category": "Think tank"
+  },
+  {
+    "name": "JP Spencer",
+    "role": "Director of Devolution",
+    "org": "Labour Together",
+    "quote": "If we want sustainable growth around the country, devolved decision-making matters. Street votes are an interesting proposal that could give communities more power over how their street evolves with the decision taken by the people who know their area best.",
     "category": "Think tank"
   },
   {
