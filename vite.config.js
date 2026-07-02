@@ -27,12 +27,15 @@ function loadQuotes() {
 const AVATARS = {
   'Yuan Yang MP': './avatars/yuan-yang.jpg',
   'Mirte Boot': './avatars/mirte-boot.jpg',
+  'JP Spencer': './avatars/jp-spencer.jpg',
+  'Rt Revd Dr Guli Francis-Dehqani': './avatars/guli-francis-dehqani.jpg',
+  'Tom Rutland MP': './avatars/tom-rutland.jpg',
   'Toby Lloyd': './avatars/toby-lloyd.jpg',
 }
 
 function initialsFor(name) {
   return name
-    .replace(/\b(MP|Sir|Dr|Prof\.?|Mr|Ms|Mrs|Lord|The)\b\.?/gi, '')
+    .replace(/\b(MP|Sir|Dr|Prof\.?|Mr|Ms|Mrs|Lord|The|Rt|Revd|Rev)\b\.?/gi, '')
     .trim()
     .split(/\s+/)
     .filter(Boolean)
@@ -60,7 +63,7 @@ function renderQuoteCard(q, { featured = false } = {}) {
     const avatarSrc = AVATARS[q.name]
     const initials = initialsFor(q.name)
     const inner = avatarSrc
-      ? `<img src="${avatarSrc}" alt="" loading="lazy" width="56" height="56" onerror="this.parentElement.dataset.fallback='1';this.replaceWith(Object.assign(document.createElement('span'),{className:'voice-avatar-initials',textContent:'${initials}'}))" />`
+      ? `<img src="${avatarSrc}" alt="" loading="lazy" width="76" height="76" onerror="this.parentElement.dataset.fallback='1';this.replaceWith(Object.assign(document.createElement('span'),{className:'voice-avatar-initials',textContent:'${initials}'}))" />`
       : `<span class="voice-avatar-initials">${escapeHtml(initials)}</span>`
     headHtml = `
       <header class="voice-card-head">
@@ -93,10 +96,15 @@ function renderQuoteCard(q, { featured = false } = {}) {
 }
 
 // Pick which quotes get hero billing — by exact `name` match.
-// Cross-spectrum default: Labour MP, climate/economics voice, sector authority.
+// Renders in this order into the 3-wide featured grid, left-to-right,
+// top-to-bottom (so first three = top row, next three = second row).
+// Cross-spectrum billing: Labour MPs, faith, think tanks, sector authority.
 const FEATURED_NAMES = [
   'Yuan Yang MP',
   'Mirte Boot',
+  'JP Spencer',
+  'Rt Revd Dr Guli Francis-Dehqani',
+  'Tom Rutland MP',
   'Toby Lloyd',
 ]
 

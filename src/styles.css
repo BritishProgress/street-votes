@@ -234,12 +234,12 @@ section.hero {
 }
 .main-title {
   font-family: var(--font-sans);
-  font-size: clamp(2.375rem, 1.7714rem + 2.4762vw, 4rem);
+  font-size: clamp(2rem, 0.34rem + 3.37vw, 3.375rem);
   font-weight: 200;
   line-height: 115%;
   letter-spacing: -.02em;
   color: var(--paper-alt);
-  font-stretch: 120%;
+  font-stretch: 100%;
   margin: 0;
 }
 .hero-lede {
@@ -616,13 +616,13 @@ section.hero {
   min-height: 320px;
 }
 .voice-card-head {
-  display: flex; align-items: center; gap: 14px;
-  padding-bottom: 16px;
+  display: flex; align-items: center; gap: 18px;
+  padding-bottom: 18px;
   border-bottom: .5px solid color-mix(in srgb, var(--green-mid) 70%, transparent);
 }
 .voice-avatar {
   flex-shrink: 0;
-  width: 56px; height: 56px;
+  width: 76px; height: 76px;
   border: 1px solid var(--green-mid);
   background:
     linear-gradient(transparent calc(50% - .5px), color-mix(in srgb, var(--green-mid) 35%, transparent) calc(50% - .5px) calc(50% + .5px), transparent calc(50% + .5px)),
@@ -637,7 +637,7 @@ section.hero {
   font-family: var(--font-mono);
   font-weight: 400;
   color: var(--green-neon);
-  font-size: 14px;
+  font-size: 19px;
   letter-spacing: .08em;
   line-height: 1;
   position: relative;
@@ -645,21 +645,17 @@ section.hero {
 }
 .voice-attrib--head { gap: 3px; border-top: 0; padding-top: 0; min-width: 0; }
 .voice-attrib--head .name {
-  font-size: clamp(.92rem, .7rem + .25vw, 1.05rem);
-  font-weight: 500;
-  white-space: nowrap;
-  overflow: hidden; text-overflow: ellipsis;
+  font-size: clamp(1.08rem, .86rem + .3vw, 1.28rem);
+  font-weight: 600;
 }
 .voice-attrib--head .role {
-  font-size: clamp(.7rem, .55rem + .12vw, .78rem);
-  line-height: 138%;
-  display: -webkit-box;
-  -webkit-line-clamp: 2; -webkit-box-orient: vertical;
-  overflow: hidden;
+  font-size: clamp(.84rem, .7rem + .16vw, .94rem);
+  line-height: 140%;
+  color: color-mix(in srgb, var(--paper-alt) 80%, transparent);
 }
 .voice-card--featured blockquote {
-  font-size: clamp(.92rem, .68rem + .32vw, 1.04rem);
-  line-height: 156%;
+  font-size: clamp(.76rem, .62rem + .18vw, .85rem);
+  line-height: 152%;
 }
 
 /* ============================================================
@@ -684,12 +680,21 @@ section.hero {
   padding: 26px 20px;
   border: .5px solid var(--paper-border-alt);
   min-height: 116px;
+  transition: background-color .2s ease-in-out;
 }
+.backer:hover { background: var(--paper-alt); }
 .backer-mark {
   height: 52px; width: 100%;
   display: flex; align-items: center; justify-content: center;
 }
-.backer-mark img { max-width: 90%; max-height: 52px; object-fit: contain; }
+.backer-mark img { max-width: 90%; max-height: 52px; object-fit: contain; opacity: .88; transition: opacity .2s ease; }
+.backer:hover .backer-mark img { opacity: 1; }
+/* Logos link out to each org — make the anchor fill its cell so the whole
+   tile is clickable and logo sizing is unchanged. */
+.backer-mark a, .logo-cell a {
+  display: flex; align-items: center; justify-content: center;
+  width: 100%; height: 100%;
+}
 @media (max-width: 1024px) { .backers-row { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 768px) {
   .backers { padding: 34px 20px; }
@@ -975,7 +980,7 @@ footer {
     padding: 24px 22px 22px;
     gap: 14px;
   }
-  .main-title { font-size: clamp(2rem, 1.5rem + 4vw, 2.6rem); line-height: 108%; letter-spacing: -.025em; }
+  .main-title { font-size: clamp(1.7rem, 1.1rem + 3vw, 2.05rem); line-height: 108%; letter-spacing: -.025em; }
   .hero-ctas { margin-top: 2px; }
 
   nav ul {

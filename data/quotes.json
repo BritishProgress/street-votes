@@ -288,7 +288,7 @@
   },
   {
     "name": "Rose Grayston",
-    "role": "",
+    "role": "Editor of Red Brick; former adviser to the Minister for Housing and Planning",
     "org": "",
     "quote": "Shouldn't we give under-used alleys in our cities a new lease of life by converting them into additional housing? Definitely! Some will worry about parking provision, but where public transport is strong this should be surmountable.",
     "category": "Housing"
@@ -372,7 +372,7 @@
   },
   {
     "name": "Stella Tsantekidou",
-    "role": "",
+    "role": "Writer and political commentator",
     "org": "",
     "quote": "This is a great plan and similar to what has worked in many other countries, including in some attractive places I know of in Greece where they had similar settlements. 2/3 of existing residents needed to give automatic planing permission, they get either an uplift or allowed to expand their own home, and have a say on aesthetic character of their neighbourhood.",
     "category": "Other"
@@ -393,14 +393,14 @@
   },
   {
     "name": "Matt Clifford",
-    "role": "",
+    "role": "Co-founder of Entrepreneur First and Chair of ARIA",
     "org": "",
     "quote": "This is excellent!",
     "category": "Other"
   },
   {
     "name": "Lord Taylor of Goss Moor",
-    "role": "",
+    "role": "Liberal Democrat peer; former Chair of the National Housing Federation",
     "org": "",
     "quote": "Neighbourhood Planning has proven that local communities can engage positively in shaping their community and permitting growth. This paper takes that a step further – recognising that 20th century suburbia has been frozen in time, because there is no way the people who live there can choose or benefit from the evolution of suburban streets. Street level democratisation of development is a profoundly important idea that could have a key role to play in addressing both the housing shortage and creating more sustainable and attractive communities. The Government should give careful consideration to these important proposals.",
     "category": "Politics"
@@ -456,7 +456,7 @@
   },
   {
     "name": "The Lord Haskel",
-    "role": "",
+    "role": "Labour peer and former Deputy Speaker of the House of Lords",
     "org": "",
     "quote": "Many economists believe that restricting housing supply is a drag on our economy and puts us at a significant disadvantage. Affordable housing is essential for social mobility, and the so-called street plans could potentially deliver thousands of homes near public transport in high housing cost areas, with economic gain shared among all the community.",
     "category": "Politics"
@@ -554,8 +554,8 @@
   },
   {
     "name": "Stephen Bush",
-    "role": "",
-    "org": "",
+    "role": "Associate editor and columnist",
+    "org": "Financial Times",
     "quote": "...for all I am dubious it will work it's still the closest to a big leap forward we're gonna get",
     "category": "Press"
   },
@@ -589,8 +589,8 @@
   },
   {
     "name": "Mirte Boot",
-    "role": "Co-founder & UK Director",
-    "org": "Carbon Balance Initiative",
+    "role": "Director of IPPR North, Co-founder of the Carbon Balance Initiative",
+    "org": "",
     "quote": "Meaningful discussion and collective decision-making – especially on neighborhood development that shapes our daily lives – form the backbone of true democracy. I'm excited about street votes giving communities the power to build, not just block, putting the financial benefits into residents' pockets while ensuring tenants have an equal voice in the process.",
     "category": "Think tank"
   },
