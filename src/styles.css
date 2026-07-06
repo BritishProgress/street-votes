@@ -34,9 +34,22 @@
   --columnQuantity: 54;
   --mobileColumnQuantity: 24;
   --column-width: calc(100vw / var(--columnQuantity));
+
+  /* Sticky header height — the hero subtracts this so it fills exactly
+     one viewport below the header (see section.hero). */
+  --header-h: 80px;
+  /* Blueprint grid cell for the hero backdrop (small = dense grid). */
+  --hero-cell: 24px;
+  /* Hero plate height — the boxes sit smaller than the viewport so the
+     green + grid breathe around them (see .hero-text / .hero-figure). */
+  --plate-h: clamp(300px, 56vh, 520px);
 }
 @media (max-width: 768px) {
-  :root { --column-width: calc(100vw / var(--mobileColumnQuantity)); }
+  :root {
+    --column-width: calc(100vw / var(--mobileColumnQuantity));
+    --header-h: 50px;
+    --hero-cell: 18px;
+  }
 }
 
 * { box-sizing: border-box; }
@@ -124,106 +137,74 @@ body.nav-open .burger div:nth-child(3) { transform: translateY(-5px) rotate(-45d
 
 /* ============================================================
    HERO
-   Aspect 60/33, dark green, blueprint grid behind, illustration
-   on right half with mix-blend-mode, text-card lower-left.
+   Two-column split: text plate (left) + framed sketch (right),
+   on dark green over a subtle blueprint grid. Fills exactly one
+   viewport below the sticky header. No line-art SVGs — the hero
+   art is a single image (public/street-votes-hero.jpg).
    ============================================================ */
 section.hero {
   position: relative;
-  /* Fill exactly the viewport on open — was aspect-ratio: 60/33, which made the
-     hero taller than the screen on wide displays and ran past the fold. */
-  height: 100vh;
-  height: 100svh;
+  display: flex;
+  /* Fill exactly the viewport below the sticky header. svh keeps mobile
+     from overflowing when the browser chrome is showing. */
+  min-height: calc(100svh - var(--header-h));
   background: var(--green-dark);
   overflow: hidden;
 }
 
-/* 33 horizontal × 60 vertical hairlines, faded to the right */
+/* Blueprint grid backdrop — fine hairlines, gently faded so the
+   text and image read first. */
 .hero-rules {
   position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background-image:
-    repeating-linear-gradient(
-      to bottom,
-      var(--green-mid) 0 1px,
-      transparent 1px calc(100% / 33)
-    ),
-    repeating-linear-gradient(
-      to right,
-      var(--green-mid) 0 1px,
-      transparent 1px calc(100% / 60)
-    );
-  opacity: .35;
-  -webkit-mask-image: linear-gradient(110deg, #000 0%, #000 55%, transparent 95%);
-  mask-image: linear-gradient(110deg, #000 0%, #000 55%, transparent 95%);
+    linear-gradient(to right,  color-mix(in srgb, var(--green-mid) 45%, transparent) 0 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--green-mid) 45%, transparent) 0 1px, transparent 1px);
+  background-size: var(--hero-cell) var(--hero-cell);
+  opacity: .5;
+  /* Directional fade — grid strong at the top-left, fading out to the right
+     (as the original hero did) so it never competes with the sketch. */
+  -webkit-mask-image: linear-gradient(110deg, #000 0%, #000 50%, transparent 92%);
+          mask-image: linear-gradient(110deg, #000 0%, #000 50%, transparent 92%);
 }
 
-.hero-grid-layer {
-  position: absolute; inset: 0; z-index: 2;
+.hero-inner {
+  position: relative; z-index: 2;
+  flex: 1;
   display: grid;
-  grid-template-columns: repeat(60, minmax(0, 1fr));
-  grid-template-rows:    repeat(33, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+  grid-template-rows: minmax(0, 1fr);
+  /* Centre the plates in the row so green + grid show above and below them. */
+  align-items: center;
+  gap: clamp(22px, 3vw, 52px);
+  padding: clamp(24px, 3.6vh, 56px) clamp(20px, 4vw, 72px);
 }
 
-.main-background-image {
-  grid-column: 27 / span 35;
-  grid-row: 1 / span 33;
-  position: relative; z-index: 3;
-  display: flex; align-items: center; justify-content: center;
-  padding: 4% 6%;
-}
-.main-background-image svg {
-  width: 100%; height: 100%;
-  stroke: var(--green-neon);
-  opacity: .9;
-}
-.main-background-image svg * { stroke: inherit; }
-.main-background-image svg text { fill: var(--green-neon) !important; stroke: none; }
-
-.image-card {
-  grid-column: 18 / span 11;
-  grid-row: 4 / span 9;
-  background: var(--green-dark);
-  border: 2px solid var(--green-mid);
-  z-index: 10;
-  display: flex; align-items: center; justify-content: center;
-  padding: 18px;
-}
-.image-card svg {
-  width: 100%; height: 100%;
-  stroke: var(--green-neon);
-}
-.image-card svg * { stroke: inherit; }
-
-.cross-hero-image, .cross-hero-text {
+/* Left: text plate — sized to a fraction of the viewport, not full-height. */
+.hero-text {
   position: relative;
-  width: calc(100vw / 60 * 2.2);
-  height: calc(100vw / 60 * 2.2);
-  background: no-repeat center/100% 100%
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50,10 L50,90 M10,50 L90,50' stroke='rgba(248,240,212,.7)' stroke-width='6'/%3E%3C/svg%3E");
-  z-index: 16;
-}
-.cross-hero-image {
-  grid-column: 28; grid-row: 3;
-  transform: translate(calc(100vw/60 * -.6), calc(100vw/60 * -.6));
-}
-.cross-hero-text {
-  grid-column: 3; grid-row: 17;
-  width: calc(100vw / 60 * 1.5);
-  height: calc(100vw / 60 * 1.5);
-  transform: translate(calc(100vw/60 * -.55), calc(100vw/60 * -.55));
+  height: var(--plate-h);
+  border: 2px solid var(--green-mid);
+  background: color-mix(in srgb, var(--green-darker) 22%, var(--green-dark));
+  padding: clamp(28px, 3.2vw, 52px);
+  display: flex; flex-direction: column; justify-content: center; gap: 18px;
 }
 
-.text-card {
-  grid-column: 3 / span 26;
-  /* span to the last grid line so the card's bottom border is the hero's
-     bottom edge — no empty grid strip below it. */
-  grid-row: 17 / -1;
+/* Right: framed sketch plate. The image is a cream-paper drawing, so it
+   reads as a pinned plate on the blueprint. Cover-cropped to fill. */
+.hero-figure {
+  position: relative; margin: 0;
+  height: var(--plate-h);
   border: 2px solid var(--green-mid);
-  background: var(--green-dark);
-  z-index: 10;
-  padding: 32px 34px;
-  display: flex; align-items: flex-start; justify-content: center;
+  background: var(--paper);
+  overflow: hidden;
 }
-.text-card { flex-direction: column; gap: 16px; padding: 28px 34px; }
+.hero-image {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  /* Bias the crop toward the lively lower street, not the empty sky. */
+  object-position: 50% 64%;
+}
+
 .hero-eyebrow {
   font-family: var(--font-mono);
   font-size: clamp(.6rem, .45rem + .2vw, .78rem);
@@ -266,11 +247,6 @@ section.hero {
   transition: border-color .15s ease;
 }
 .hero-jump:hover { border-bottom-color: var(--orange); }
-@media (max-width: 768px) {
-  .hero-lede { display: none; }
-  .text-card { padding: 22px; gap: 12px; }
-  .hero-ctas { gap: 14px; }
-}
 
 /* ============================================================
    FEATURED QUOTES BAND
@@ -953,33 +929,21 @@ footer {
   .burger { display: flex; }
 
   section.hero {
-    /* Compact hero that fits comfortably above the fold on phones.
-       Without the eyebrow/lede, the card needs less room; let the
-       illustration breathe at the top and the card anchor the bottom. */
-    aspect-ratio: auto;
-    width: 100%;
-    height: clamp(500px, 82vh, 640px);
+    /* Stack on phones: text plate on top, sketch band below — the pair
+       centred so green + grid show above and below. Still fills exactly
+       one viewport under the shorter mobile header. */
+    min-height: calc(100svh - var(--header-h));
   }
-  .hero-grid-layer { grid-template-columns: repeat(var(--mobileColumnQuantity), minmax(0, 1fr)); }
-  .image-card, .cross-hero-image { display: none; }
-  .main-background-image {
-    grid-column: 5 / span 16;
-    grid-row: 3 / span 15;
-    opacity: .9;
-    padding: 0;
-  }
-  .cross-hero-text {
-    grid-column: 3; grid-row: 19;
-    width: calc(100vw / var(--mobileColumnQuantity) * 1.4);
-    height: calc(100vw / var(--mobileColumnQuantity) * 1.4);
-    transform: translate(calc(100vw/var(--mobileColumnQuantity) * -.5), calc(100vw/var(--mobileColumnQuantity) * -.5));
-  }
-  .text-card {
-    grid-column: 3 / span 20;
-    grid-row: 19 / span 14;
-    padding: 24px 22px 22px;
+  .hero-inner {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    align-content: center;
     gap: 14px;
+    padding: 18px 16px;
   }
+  .hero-lede { display: none; }
+  .hero-text { height: auto; padding: 24px 22px; gap: 12px; }
+  .hero-figure { height: clamp(210px, 32svh, 320px); }
   .main-title { font-size: clamp(1.7rem, 1.1rem + 3vw, 2.05rem); line-height: 108%; letter-spacing: -.025em; }
   .hero-ctas { margin-top: 2px; }
 
