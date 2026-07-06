@@ -205,21 +205,6 @@ section.hero {
   object-position: 50% 64%;
 }
 
-/* Hero corner marks: the site-wide .basic-cross sits centred *on* a corner,
-   which doubled up against the plates' 2px border and read as awkward
-   brackets. Here we inset them just inside each corner so they float cleanly
-   on the field. Scoped to the hero — other cards keep the centred look. */
-.hero-text .basic-cross,
-.hero-figure .basic-cross {
-  width: 12px; height: 12px;
-  transform: none;
-  inset: auto;
-}
-.hero-text .basic-cross.tl, .hero-figure .basic-cross.tl { top: 12px;    left: 12px;  }
-.hero-text .basic-cross.tr, .hero-figure .basic-cross.tr { top: 12px;    right: 12px; }
-.hero-text .basic-cross.bl, .hero-figure .basic-cross.bl { bottom: 12px; left: 12px;  }
-.hero-text .basic-cross.br, .hero-figure .basic-cross.br { bottom: 12px; right: 12px; }
-
 .hero-eyebrow {
   font-family: var(--font-mono);
   font-size: clamp(.6rem, .45rem + .2vw, .78rem);
