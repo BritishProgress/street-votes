@@ -14,7 +14,7 @@ The site walks a visitor through four ideas, top to bottom:
 2. **Backed by** — a short "credibility strip" of six lead supporter logos, high up the page so it's seen early.
 3. **What it is / How it works** — plain-English explanation of street votes, with a four-step process diagram.
 4. **Endorsements** — a wall of public quotes from MPs, peers, academics, architects, journalists and campaigners across the political spectrum. The point is to demonstrate cross-aisle support.
-5. **Supporters & International** — the full wall of organisation logos backing the idea (logo only, no names), and a short note that the idea is being picked up internationally (New Zealand, Canada, US, Ireland).
+5. **Supporters** — the full wall of organisation logos backing the idea (logo only, no names).
 6. **Contact / newsletter signup.**
 
 A few things worth knowing in your head before you direct any changes:

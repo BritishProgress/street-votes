@@ -96,7 +96,7 @@ Edit `FEATURED_NAMES` in `vite.config.js`. Names must match the `name` column in
 
 ### Edit copy on a section
 
-Almost all copy lives in `index.html`. Search for the section's `id` (`#what`, `#how`, `#international`, etc.). Section eyebrows and headings follow the pattern in "Conventions" above — don't strip the `.section-micro` `+ Eyebrow` line.
+Almost all copy lives in `index.html`. Search for the section's `id` (`#how`, `#supporters`, `#contact`, etc.). Section eyebrows and headings follow the pattern in "Conventions" above — don't strip the `.section-micro` `+ Eyebrow` line.
 
 ### Add / swap a supporter logo
 

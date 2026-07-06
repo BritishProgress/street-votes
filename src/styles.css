@@ -719,67 +719,6 @@ section.hero {
 }
 
 /* ============================================================
-   INTERNATIONAL
-   ============================================================ */
-.international {
-  padding: calc(var(--column-width) * 2.5) calc(var(--column-width) * 3);
-  background: var(--paper);
-}
-.intl-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  border: .5px solid var(--paper-border);
-}
-.intl-card {
-  padding: 24px 22px;
-  border: .5px solid var(--paper-border);
-  display: flex; flex-direction: column; gap: 12px;
-  min-height: 220px;
-  justify-content: space-between;
-  transition: background-color .2s ease-in-out;
-}
-.intl-card:hover { background: var(--paper-alt); }
-.intl-head {
-  display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
-}
-.intl-place {
-  font-family: var(--font-mono);
-  font-size: clamp(.6rem, .45rem + .2vw, .75rem);
-  text-transform: uppercase;
-  letter-spacing: .1em;
-  color: var(--green-dark);
-  padding-top: 4px;
-}
-.intl-stamp {
-  flex-shrink: 0;
-  display: inline-flex; align-items: center; justify-content: center;
-  width: 30px; height: 30px;
-  border: 1px solid var(--ink-border);
-  font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: .06em;
-  color: var(--ink-soft);
-  background:
-    linear-gradient(transparent calc(50% - .5px), color-mix(in srgb, var(--ink-border) 45%, transparent) calc(50% - .5px) calc(50% + .5px), transparent calc(50% + .5px)),
-    linear-gradient(90deg, transparent calc(50% - .5px), color-mix(in srgb, var(--ink-border) 45%, transparent) calc(50% - .5px) calc(50% + .5px), transparent calc(50% + .5px));
-}
-.intl-card h3 {
-  font-family: var(--font-sans);
-  font-weight: 300;
-  line-height: 128%;
-  color: var(--ink);
-  font-size: clamp(.98rem, .72rem + .42vw, 1.18rem);
-  letter-spacing: -.005em;
-}
-.intl-card p {
-  color: var(--ink-muted);
-  font-size: clamp(.82rem, .58rem + .25vw, .95rem);
-  line-height: 156%;
-}
-@media (max-width: 1024px) { .intl-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 540px)  { .intl-grid { grid-template-columns: 1fr; } }
-
-/* ============================================================
    CONTACT / CTA
    ============================================================ */
 .contact-section {
@@ -963,8 +902,7 @@ footer {
   .voices-featured-band,
   .how,
   .voices,
-  .supporters,
-  .international {
+  .supporters {
     padding: 40px 20px;
   }
   .overview-section { padding: 30px 16px; }
