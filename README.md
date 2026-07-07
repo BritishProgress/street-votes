@@ -1,6 +1,6 @@
 # Street Votes microsite
 
-A one-page campaigning website explaining **street votes** — a planning idea that lets neighbours on a single street vote together to allow gentler density (terraces, mansion blocks) on their own road, in exchange for a share of the value it unlocks. The site exists to make the policy intuitive to a general audience, show that it has broad political and sector backing, and collect interest via a newsletter signup.
+A one-page campaigning website explaining **street votes** — a planning idea that lets neighbours on a single street vote together to allow gentler density (terraces, mansion blocks) on their own road, in exchange for a share of the value it unlocks. The site exists to make the policy intuitive to a general audience, show that it has broad political and sector backing, and make it easy to get in touch.
 
 **Live at:** `streetvotes.britishprogress.org` *(not yet deployed — see "Deployment" below)*
 **Repo:** https://github.com/YIMBYAlliance/cbp-svs *(private, under YIMBY Alliance org)*
@@ -15,13 +15,13 @@ The site walks a visitor through four ideas, top to bottom:
 3. **What it is / How it works** — plain-English explanation of street votes, with a four-step process diagram.
 4. **Endorsements** — a wall of public quotes from MPs, peers, academics, architects, journalists and campaigners across the political spectrum. The point is to demonstrate cross-aisle support.
 5. **Supporters** — the full wall of organisation logos backing the idea (logo only, no names).
-6. **Contact / newsletter signup.**
+6. **Get in touch** — a short contact section with an email link.
 
 A few things worth knowing in your head before you direct any changes:
 
 - The **visual style is deliberate**: dark green background, off-white "paper" cream, neon-green hairlines that mimic an architect's blueprint, and small `+` crosshair markers in the corners of cards. This is the "Centre for British Progress house style" — please don't restyle it casually.
 - The **endorsement quotes come from a Google Sheet** that's manually exported to a CSV in this repo. They get sanitised and grouped by sector at build time. See "Updating endorsement quotes" below.
-- The site has **no backend** and no database. Everything is generated as static files at build time. The newsletter signup form is currently a stub (it pretends to submit and shows a thank-you message) — it isn't actually capturing emails yet.
+- The site has **no backend** and no database. Everything is generated as static files at build time. There's no newsletter form — the "Get in touch" section is simply an email link (`mailto:`) to `contact@britishprogress.org`.
 - **Supporter logos live in two places.** Six lead logos in the "Backed by" strip (high up), and the full coalition lower down — both **logos only, no names**. All logo files sit in `public/supporters/`. Logos now show in their **natural brand colours** on the cream paper (an earlier version flattened them all to one ink colour, which broke multi-colour and white logos). To add/remove/reorder a supporter, ask Claude — it edits the `backers` strip and/or the `logo-wall` grid in `index.html`.
 
 ## How to make changes
@@ -42,7 +42,7 @@ You'll mostly do this by asking Claude Code. A typical flow:
 - "Add [organisation] to the supporters wall" / "move [organisation] up into the lead 'Backed by' strip."
 - "Change the hero headline from 'More homes, street by street.' to '…'."
 - "Run the site locally so I can see my change in the browser."
-- "Wire the newsletter form up to Mailchimp — here's the form action URL."
+- "Change the contact email address or the 'Get in touch' wording."
 
 ### Things to be careful about
 
