@@ -61,7 +61,7 @@ Google Sheet  →  data/quotes-raw.csv  →  scripts/sanitise-quotes.mjs  →  d
 
 ## Deployment
 
-**Not yet wired up.** The repo (`YIMBYAlliance/cbp-svs`, private) is on GitHub but no Vercel project is connected. Final hosting decision pending with **Maxx at CBP**; long-term ownership will sit with **CBP head of ops**.
+**Not yet wired up.** The repo (`BritishProgress/street-votes`, private — transferred from `YIMBYAlliance/cbp-svs`) is on GitHub but no Vercel project is connected. Final hosting decision pending with **Maxx at CBP**; long-term ownership will sit with **CBP head of ops**.
 
 Once Vercel is connected:
 
