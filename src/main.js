@@ -59,17 +59,3 @@ if (wall) {
     resizeTimer = setTimeout(layout, 150)
   })
 }
-
-// Newsletter form (stub)
-const form = document.getElementById('newsletter-form')
-if (form) {
-  form.addEventListener('submit', (e) => {
-    e.preventDefault()
-    const input = form.querySelector('input')
-    const button = form.querySelector('button')
-    input.value = ''
-    input.setAttribute('placeholder', 'Thanks — we’ll be in touch.')
-    button.textContent = 'Subscribed'
-    button.disabled = true
-  })
-}
