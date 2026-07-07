@@ -3,7 +3,7 @@
 A one-page campaigning website explaining **street votes** — a planning idea that lets neighbours on a single street vote together to allow gentler density (terraces, mansion blocks) on their own road, in exchange for a share of the value it unlocks. The site exists to make the policy intuitive to a general audience, show that it has broad political and sector backing, and make it easy to get in touch.
 
 **Live at:** `streetvotes.britishprogress.org` *(not yet deployed — see "Deployment" below)*
-**Repo:** https://github.com/YIMBYAlliance/cbp-svs *(private, under YIMBY Alliance org)*
+**Repo:** https://github.com/BritishProgress/street-votes *(private, under the Centre for British Progress org)*
 **Stack (plain English):** A single-page static website built with Vite (a build tool), written in plain HTML/CSS/JavaScript with no framework. Quotes are loaded from a CSV file at build time. It's designed to be hosted on Vercel.
 
 ## What this project does
@@ -95,7 +95,7 @@ The **three featured quotes** that appear above the fold are picked by exact nam
 
 **Not wired up yet.** This is the most important open thread in the handover.
 
-- The repo is private on GitHub under YIMBY Alliance: https://github.com/YIMBYAlliance/cbp-svs
+- The repo is private on GitHub under the Centre for British Progress org: https://github.com/BritishProgress/street-votes
 - `vercel.json` is already in the repo, so once the GitHub repo is connected to a Vercel project it should "just work" — Vercel auto-detects Vite and uses `pnpm build` (output: `dist/`).
 - The intended URL is **`streetvotes.britishprogress.org`** (subdomain on the main CBP domain).
 - **Who sets this up:** decision pending with Maxx at CBP. Long-term, hosting should sit under the CBP Vercel team and be managed by CBP head of ops.
@@ -108,7 +108,7 @@ The site currently uses **no third-party API keys** — everything is static. Th
 
 | Thing | What it's for | Owner / where it lives | Notes |
 |---|---|---|---|
-| GitHub repo | Source code | YIMBY Alliance org | Private. Add maintainers via GitHub org settings. |
+| GitHub repo | Source code | Centre for British Progress org | Private. Add maintainers via GitHub org settings. |
 | Vercel project | Hosting + deploys | **TBD — Maxx / CBP head of ops** | Not yet created. See Deployment. |
 | Domain `britishprogress.org` | DNS for the subdomain | CBP (head of ops) | DNS record needed once Vercel is set up: `CNAME streetvotes → cname.vercel-dns.com` (or similar — Vercel will tell you). |
 | Endorsements Google Sheet | Source of quote data | YIMBY Alliance (James) | Ask James for edit access. |
