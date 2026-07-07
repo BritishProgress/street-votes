@@ -497,7 +497,7 @@ section.hero {
   display: flex; align-items: center; justify-content: center;
   padding: 4px; margin-top: 2px;
 }
-.how-illus svg { width: 92%; height: 92%; }
+.how-illus svg { width: 92%; height: 92%; color: var(--ink); }
 .how-card h3 {
   font-family: var(--font-sans);
   font-weight: 300;
