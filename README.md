@@ -2,7 +2,7 @@
 
 A one-page campaigning website explaining **street votes** — a planning idea that lets neighbours on a single street vote together to allow gentler density (terraces, mansion blocks) on their own road, in exchange for a share of the value it unlocks. The site exists to make the policy intuitive to a general audience, show that it has broad political and sector backing, and make it easy to get in touch.
 
-**Live at:** `street-votes.britishprogress.org` *(not yet deployed — see "Deployment" below)*
+**Live at:** `street-votes.britishprogress.org`
 **Repo:** https://github.com/BritishProgress/street-votes *(private, under the Centre for British Progress org)*
 **Stack (plain English):** A single-page static website built with Vite (a build tool), written in plain HTML/CSS/JavaScript with no framework. Quotes are loaded from a CSV file at build time. It's designed to be hosted on Vercel.
 
